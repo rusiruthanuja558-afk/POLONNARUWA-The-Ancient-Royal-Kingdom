@@ -1,0 +1,3637 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>POLONNARUWA — The Ancient Royal Kingdom of Sri Lanka</title>
+  <meta name="description" content="Cinematic historical and tourism archive of Polonnaruwa, Sri Lanka's medieval royal capital and UNESCO World Heritage Site." />
+  <meta property="og:title" content="POLONNARUWA — The Ancient Royal Kingdom of Sri Lanka" />
+  <meta property="og:description" content="Cinematic historical and tourism archive of Polonnaruwa, Sri Lanka's medieval royal capital and UNESCO World Heritage Site." />
+  <meta property="og:type" content="website" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Noto+Sans+Sinhala:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --gold: #D4AF37;
+      --gold-soft: rgba(212, 175, 55, 0.28);
+      --gold-glow: rgba(212, 175, 55, 0.45);
+      --forest: #102B24;
+      --forest-deep: #0B1F1A;
+      --charcoal: #101514;
+      --ivory: #F8F5EC;
+      --ivory-muted: rgba(248, 245, 236, 0.76);
+      --ivory-subtle: rgba(248, 245, 236, 0.56);
+      --bronze: #A67C45;
+      --glass-bg: rgba(16, 33, 28, 0.54);
+      --glass-bg-strong: rgba(14, 24, 22, 0.78);
+      --glass-border: rgba(248, 245, 236, 0.16);
+      --glass-specular: rgba(255, 255, 255, 0.22);
+      --font-display: 'Cormorant Garamond', 'Noto Sans Sinhala', Georgia, serif;
+      --font-sans: 'Plus Jakarta Sans', 'Noto Sans Sinhala', system-ui, -apple-system, sans-serif;
+      --ease-liquid: cubic-bezier(0.16, 1, 0.3, 1);
+      --ease-coverflow: cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    html {
+      background-color: var(--charcoal);
+      color: var(--ivory);
+      font-family: var(--font-sans);
+      scroll-behavior: smooth;
+      overflow-x: clip;
+    }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background-color: var(--charcoal);
+      color: var(--ivory);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: clip;
+    }
+    html[lang="si"] body {
+      line-height: 1.82;
+    }
+    img { display: block; max-width: 100%; }
+    button, a { font-family: inherit; color: inherit; }
+    button:focus-visible, a:focus-visible, [tabindex]:focus-visible {
+      outline: 2px solid var(--gold);
+      outline-offset: 3px;
+    }
+
+    .sr-only {
+      position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px;
+      overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0;
+    }
+    .container {
+      width: 100%;
+      max-width: 1260px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+    @media (max-width: 640px) {
+      .container { padding: 0 16px; }
+    }
+
+    /* Liquid Glass Surfaces */
+    .liquid-glass {
+      position: relative;
+      background: linear-gradient(145deg, rgba(22, 46, 39, 0.76), rgba(12, 20, 18, 0.88));
+      border: 1px solid var(--glass-border);
+      box-shadow:
+        0 20px 50px rgba(0, 0, 0, 0.42),
+        inset 0 1px 0 var(--glass-specular),
+        inset 0 -1px 0 rgba(212, 175, 55, 0.12);
+    }
+    .liquid-glass-gold {
+      position: relative;
+      background: linear-gradient(145deg, rgba(25, 52, 44, 0.80), rgba(13, 21, 19, 0.90));
+      border: 1px solid rgba(212, 175, 55, 0.34);
+      box-shadow:
+        0 24px 60px rgba(0, 0, 0, 0.48),
+        0 0 28px rgba(212, 175, 55, 0.08),
+        inset 0 1px 0 rgba(255, 244, 210, 0.24);
+    }
+    .glass-frosted {
+      -webkit-backdrop-filter: blur(12px);
+      backdrop-filter: blur(12px);
+    }
+    @supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+      .liquid-glass, .liquid-glass-gold {
+        background: rgba(15, 29, 25, 0.96);
+      }
+    }
+    .glass-sheen::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      border-radius: inherit;
+      background: linear-gradient(115deg, transparent 20%, rgba(255, 255, 255, 0.09) 45%, transparent 70%);
+      opacity: 0;
+      transition: opacity 0.45s var(--ease-liquid);
+      pointer-events: none;
+    }
+    .glass-sheen:hover::after { opacity: 1; }
+
+    .glass-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      min-height: 44px;
+      padding: 10px 22px;
+      border-radius: 999px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      letter-spacing: 0.01em;
+      text-decoration: none;
+      cursor: pointer;
+      white-space: normal;
+      text-align: center;
+      max-width: 100%;
+      line-height: 1.3;
+      border: 1px solid rgba(248, 245, 236, 0.24);
+      background: linear-gradient(145deg, rgba(255, 255, 255, 0.14), rgba(255, 255, 255, 0.05));
+      -webkit-backdrop-filter: blur(12px);
+      backdrop-filter: blur(12px);
+      box-shadow: 0 10px 28px rgba(0, 0, 0, 0.3), inset 0 1px 0 rgba(255, 255, 255, 0.28);
+      transition: transform 0.18s var(--ease-liquid), border-color 0.2s ease, background 0.2s ease, box-shadow 0.2s ease;
+    }
+    .glass-btn:hover {
+      transform: translateY(-2px);
+      border-color: rgba(212, 175, 55, 0.62);
+      background: linear-gradient(145deg, rgba(212, 175, 55, 0.24), rgba(16, 43, 36, 0.65));
+      box-shadow: 0 14px 34px rgba(0, 0, 0, 0.42), 0 0 22px rgba(212, 175, 55, 0.18);
+    }
+    .glass-btn:active { transform: translateY(0) scale(0.98); }
+    .glass-btn-primary {
+      background: linear-gradient(135deg, rgba(212, 175, 55, 0.92), rgba(166, 124, 69, 0.92));
+      color: #0E1413;
+      border-color: rgba(255, 238, 179, 0.55);
+      box-shadow: 0 12px 32px rgba(212, 175, 55, 0.25), inset 0 1px 0 rgba(255, 255, 255, 0.45);
+    }
+    .glass-btn-primary:hover {
+      background: linear-gradient(135deg, #E2BF4C, #B6894E);
+      color: #0A100F;
+      border-color: #F4DE8A;
+    }
+
+    /* Loading Curtain */
+    #page-loader {
+      position: fixed;
+      inset: 0;
+      z-index: 9999;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 16px;
+      background: radial-gradient(circle at center, #14332B 0%, #0B1110 75%);
+      transition: opacity 0.6s var(--ease-liquid), visibility 0.6s ease;
+    }
+    #page-loader.loaded {
+      opacity: 0;
+      visibility: hidden;
+      pointer-events: none;
+    }
+    .loader-ring {
+      width: 56px;
+      height: 56px;
+      border-radius: 50%;
+      border: 2px solid rgba(212, 175, 55, 0.18);
+      border-top-color: var(--gold);
+      animation: spin 1s linear infinite;
+    }
+    @keyframes spin { to { transform: rotate(360deg); } }
+
+    /* Floating Apple Liquid Glass Navigation */
+    .nav-shell {
+      position: fixed;
+      top: 14px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: min(1340px, calc(100% - 24px));
+      z-index: 900;
+      border-radius: 999px;
+      padding: 8px 14px 8px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      background: linear-gradient(145deg, rgba(16, 36, 30, 0.62), rgba(12, 19, 18, 0.74));
+      border: 1px solid rgba(248, 245, 236, 0.18);
+      box-shadow: 0 18px 42px rgba(0, 0, 0, 0.45), inset 0 1px 0 rgba(255, 255, 255, 0.24);
+      -webkit-backdrop-filter: blur(12px);
+      backdrop-filter: blur(12px);
+      transition: background 0.3s ease, border-color 0.3s ease;
+    }
+    .nav-shell.scrolled {
+      background: rgba(11, 20, 18, 0.86);
+      border-color: rgba(212, 175, 55, 0.28);
+    }
+    .nav-brand {
+      font-family: var(--font-display);
+      font-size: 1.25rem;
+      font-weight: 700;
+      letter-spacing: 0.16em;
+      color: var(--ivory);
+      text-decoration: none;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .nav-brand span { color: var(--gold); }
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 4px;
+      min-width: 0;
+    }
+    .nav-link {
+      position: relative;
+      padding: 7px 10px;
+      border-radius: 999px;
+      font-size: 0.79rem;
+      font-weight: 500;
+      color: var(--ivory-muted);
+      text-decoration: none;
+      white-space: nowrap;
+      flex-shrink: 0;
+      transition: color 0.18s ease, background 0.18s ease;
+    }
+    .nav-link:hover {
+      color: var(--ivory);
+      background: rgba(255, 255, 255, 0.08);
+    }
+    .nav-link.active {
+      color: #0E1413;
+      background: linear-gradient(135deg, var(--gold), #E6C75E);
+      font-weight: 600;
+      box-shadow: 0 4px 16px rgba(212, 175, 55, 0.32);
+    }
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-shrink: 0;
+    }
+    .lang-switch {
+      display: inline-flex;
+      align-items: center;
+      padding: 3px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(248, 245, 236, 0.18);
+    }
+    .lang-btn {
+      border: 0;
+      background: transparent;
+      color: var(--ivory-muted);
+      padding: 6px 11px;
+      min-height: 32px;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 600;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: background 0.18s ease, color 0.18s ease;
+    }
+    .lang-btn.active {
+      background: var(--gold);
+      color: #0E1413;
+    }
+    .nav-hamburger {
+      display: none;
+      width: 40px;
+      height: 40px;
+      border-radius: 999px;
+      border: 1px solid rgba(248, 245, 236, 0.2);
+      background: rgba(255, 255, 255, 0.08);
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+    }
+    @media (max-width: 1120px) {
+      .nav-links { display: none; }
+      .nav-hamburger { display: inline-flex; }
+    }
+    .mobile-drawer {
+      position: fixed;
+      top: 76px;
+      left: 12px;
+      right: 12px;
+      z-index: 890;
+      border-radius: 26px;
+      padding: 14px;
+      display: none;
+      flex-direction: column;
+      gap: 4px;
+      max-height: calc(100vh - 96px);
+      overflow-y: auto;
+    }
+    .mobile-drawer.open { display: flex; }
+    .mobile-drawer a {
+      padding: 12px 16px;
+      border-radius: 14px;
+      text-decoration: none;
+      font-weight: 500;
+      color: var(--ivory);
+      transition: background 0.18s ease;
+    }
+    .mobile-drawer a:hover, .mobile-drawer a.active {
+      background: rgba(212, 175, 55, 0.18);
+      color: var(--gold);
+    }
+
+    /* Hero Section */
+    .hero {
+      position: relative;
+      min-height: 100svh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 112px 24px 88px;
+      overflow: hidden;
+    }
+    .hero-bg {
+      position: absolute;
+      inset: 0;
+      z-index: 0;
+      overflow: hidden;
+    }
+    .hero-bg img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 42%;
+      transform: scale(1.04);
+      animation: heroZoom 22s ease-in-out infinite alternate;
+      filter: saturate(1.08) contrast(1.04);
+    }
+    @keyframes heroZoom {
+      0% { transform: scale(1.02) translate3d(0, 0, 0); }
+      100% { transform: scale(1.12) translate3d(0, -1.2%, 0); }
+    }
+    .hero-scrim {
+      position: absolute;
+      inset: 0;
+      background:
+        radial-gradient(circle at 50% 42%, rgba(16, 43, 36, 0.24) 0%, rgba(10, 15, 14, 0.80) 76%),
+        linear-gradient(180deg, rgba(10, 15, 14, 0.68) 0%, rgba(10, 15, 14, 0.20) 45%, rgba(16, 21, 20, 0.96) 100%);
+      z-index: 1;
+    }
+    .hero-particles {
+      position: absolute;
+      inset: 0;
+      z-index: 2;
+      pointer-events: none;
+      overflow: hidden;
+    }
+    .particle {
+      position: absolute;
+      width: 4px;
+      height: 4px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(212, 175, 55, 0.85), transparent 70%);
+      animation: floatDust linear infinite;
+      opacity: 0;
+    }
+    @keyframes floatDust {
+      0% { transform: translateY(20px) scale(0.7); opacity: 0; }
+      20% { opacity: 0.65; }
+      80% { opacity: 0.45; }
+      100% { transform: translateY(-160px) scale(1.2); opacity: 0; }
+    }
+    .hero-content {
+      position: relative;
+      z-index: 3;
+      max-width: 960px;
+      width: 100%;
+      text-align: center;
+      padding: 40px 32px;
+      border-radius: 34px;
+      background: linear-gradient(155deg, rgba(16, 36, 30, 0.48), rgba(12, 18, 17, 0.64));
+      border: 1px solid rgba(248, 245, 236, 0.2);
+      box-shadow: 0 34px 90px rgba(0, 0, 0, 0.56), inset 0 1px 0 rgba(255, 255, 255, 0.24);
+      -webkit-backdrop-filter: blur(12px);
+      backdrop-filter: blur(12px);
+      animation: heroReveal 1s var(--ease-liquid) both;
+    }
+    @keyframes heroReveal {
+      from { opacity: 0; transform: translateY(24px) scale(0.98); }
+      to { opacity: 1; transform: translateY(0) scale(1); }
+    }
+    .hero-kicker {
+      font-size: 0.8rem;
+      letter-spacing: 0.24em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 12px;
+      font-weight: 600;
+    }
+    .hero-title {
+      font-family: var(--font-display);
+      font-size: clamp(2.05rem, 7.2vw, 5.3rem);
+      font-weight: 700;
+      line-height: 1.04;
+      letter-spacing: clamp(0.05em, 0.8vw, 0.14em);
+      margin: 0;
+      color: var(--ivory);
+      text-wrap: balance;
+      max-width: 100%;
+      overflow-wrap: break-word;
+      text-shadow: 0 10px 32px rgba(0, 0, 0, 0.45);
+    }
+    @media (max-width: 640px) {
+      .hero { padding: 88px 14px 72px; }
+      .hero-content { padding: 26px 16px; border-radius: 26px; }
+      .hero-kicker { font-size: 0.7rem; letter-spacing: 0.16em; }
+      .scroll-indicator { bottom: 14px; }
+    }
+    .hero-subtitle-en {
+      font-family: var(--font-display);
+      font-size: clamp(1.25rem, 2.4vw, 1.95rem);
+      font-weight: 500;
+      color: #EFE5C6;
+      margin: 10px 0 14px;
+      text-wrap: balance;
+    }
+    .hero-sinhala-wrap {
+      padding: 12px 0 18px;
+      border-top: 1px solid rgba(212, 175, 55, 0.24);
+      border-bottom: 1px solid rgba(212, 175, 55, 0.24);
+      margin: 14px auto 22px;
+      max-width: 720px;
+    }
+    .hero-si-main {
+      font-size: clamp(1.15rem, 2.2vw, 1.65rem);
+      font-weight: 700;
+      color: var(--gold);
+      margin: 0 0 4px;
+    }
+    .hero-si-sub {
+      font-size: clamp(0.95rem, 1.6vw, 1.15rem);
+      color: var(--ivory-muted);
+      margin: 0;
+    }
+    .hero-tagline {
+      font-size: 1rem;
+      color: var(--ivory-muted);
+      max-width: 60ch;
+      margin: 0 auto 28px;
+    }
+    .hero-cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 12px;
+    }
+    .scroll-indicator {
+      position: absolute;
+      bottom: 24px;
+      left: 50%;
+      transform: translateX(-50%);
+      z-index: 3;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 6px;
+      color: var(--ivory-muted);
+      font-size: 0.75rem;
+      letter-spacing: 0.14em;
+      text-decoration: none;
+    }
+    .scroll-mouse {
+      width: 24px;
+      height: 38px;
+      border-radius: 999px;
+      border: 1.5px solid rgba(212, 175, 55, 0.65);
+      display: flex;
+      justify-content: center;
+      padding-top: 7px;
+      background: rgba(16, 21, 20, 0.4);
+    }
+    .scroll-wheel {
+      width: 3px;
+      height: 8px;
+      border-radius: 999px;
+      background: var(--gold);
+      animation: wheelScroll 1.8s ease-in-out infinite;
+    }
+    @keyframes wheelScroll {
+      0% { transform: translateY(0); opacity: 1; }
+      75% { transform: translateY(11px); opacity: 0; }
+      100% { transform: translateY(0); opacity: 0; }
+    }
+
+    /* Section Headings & Rhythm */
+    section.band {
+      padding: 96px 0;
+      position: relative;
+    }
+    section.band-alt {
+      background: linear-gradient(180deg, rgba(16, 43, 36, 0.24) 0%, rgba(16, 21, 20, 0.12) 100%);
+      border-top: 1px solid rgba(212, 175, 55, 0.1);
+      border-bottom: 1px solid rgba(212, 175, 55, 0.1);
+    }
+    .section-head {
+      max-width: 780px;
+      margin: 0 auto 52px;
+      text-align: center;
+    }
+    .section-kicker {
+      font-size: 0.78rem;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: var(--gold);
+      font-weight: 600;
+      margin-bottom: 10px;
+    }
+    .section-title {
+      font-family: var(--font-display);
+      font-size: clamp(2rem, 4vw, 3.2rem);
+      font-weight: 700;
+      line-height: 1.12;
+      margin: 0 0 10px;
+      color: var(--ivory);
+      text-wrap: balance;
+    }
+    .section-subtitle-si {
+      font-size: clamp(1rem, 1.8vw, 1.25rem);
+      color: var(--gold);
+      font-weight: 600;
+      margin: 0 0 14px;
+    }
+    .section-lead {
+      font-size: 1rem;
+      color: var(--ivory-muted);
+      margin: 0 auto;
+      max-width: 65ch;
+    }
+    .hairline-divider {
+      height: 1px;
+      background: linear-gradient(90deg, transparent, rgba(212, 175, 55, 0.35), transparent);
+      border: 0;
+      margin: 28px 0;
+    }
+
+    /* 3D Coverflow Photo Gallery */
+    .coverflow-wrapper {
+      position: relative;
+      width: 100%;
+      overflow: hidden;
+      padding: 20px 0 12px;
+      user-select: none;
+    }
+    .coverflow-stage {
+      position: relative;
+      height: 490px;
+      width: 100%;
+      perspective: 1500px;
+      transform-style: preserve-3d;
+      touch-action: pan-y;
+    }
+    @media (max-width: 768px) {
+      .coverflow-stage { height: 390px; }
+    }
+    .cf-card {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      width: min(620px, 82vw);
+      height: 420px;
+      border-radius: 26px;
+      overflow: hidden;
+      background: #131B19;
+      border: 1px solid rgba(212, 175, 55, 0.42);
+      box-shadow:
+        0 32px 72px rgba(0, 0, 0, 0.65),
+        0 0 0 1px rgba(255, 255, 255, 0.1) inset;
+      transition:
+        transform 900ms var(--ease-coverflow),
+        opacity 900ms var(--ease-coverflow),
+        filter 900ms var(--ease-coverflow),
+        box-shadow 900ms var(--ease-coverflow);
+      will-change: transform, opacity;
+      cursor: pointer;
+    }
+    @media (max-width: 768px) {
+      .cf-card { height: 320px; width: 84vw; }
+    }
+    .cf-card.is-active {
+      border-color: rgba(212, 175, 55, 0.85);
+      box-shadow:
+        0 38px 90px rgba(0, 0, 0, 0.78),
+        0 0 40px rgba(212, 175, 55, 0.22),
+        0 0 0 1px rgba(255, 245, 210, 0.25) inset;
+    }
+    .cf-card img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 4s ease-out;
+    }
+    .cf-card.is-active img {
+      transform: scale(1.06);
+    }
+    .cf-card-reflection {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(125deg, rgba(255, 255, 255, 0.18) 0%, rgba(255, 255, 255, 0.03) 34%, transparent 56%);
+      pointer-events: none;
+    }
+    .cf-card-overlay {
+      position: absolute;
+      inset: auto 0 0 0;
+      padding: 64px 24px 20px;
+      background: linear-gradient(180deg, transparent 0%, rgba(9, 14, 13, 0.72) 45%, rgba(9, 14, 13, 0.94) 100%);
+      pointer-events: none;
+    }
+    .cf-card-num {
+      font-size: 0.74rem;
+      letter-spacing: 0.16em;
+      color: var(--gold);
+      font-weight: 600;
+      font-variant-numeric: tabular-nums;
+    }
+    .cf-card-title {
+      font-family: var(--font-display);
+      font-size: 1.55rem;
+      font-weight: 700;
+      margin: 2px 0 4px;
+      color: var(--ivory);
+    }
+    .cf-card-sub {
+      font-size: 0.85rem;
+      color: var(--ivory-muted);
+      margin: 0;
+    }
+    .cf-caption-panel {
+      max-width: 820px;
+      margin: 22px auto 0;
+      padding: 22px 26px;
+      border-radius: 24px;
+    }
+    .cf-controls {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      margin-top: 18px;
+    }
+    .cf-btn-group {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px;
+    }
+    .cf-progress-track {
+      width: 100%;
+      height: 4px;
+      border-radius: 999px;
+      background: rgba(248, 245, 236, 0.12);
+      overflow: hidden;
+      margin-top: 16px;
+    }
+    .cf-progress-fill {
+      height: 100%;
+      width: 5%;
+      border-radius: 999px;
+      background: linear-gradient(90deg, var(--bronze), var(--gold));
+      transition: width 0.5s var(--ease-liquid);
+    }
+    .cf-thumb-strip {
+      display: flex;
+      gap: 10px;
+      overflow-x: auto;
+      padding: 16px 4px 6px;
+      scrollbar-width: thin;
+      scrollbar-color: rgba(212, 175, 55, 0.45) transparent;
+    }
+    .cf-thumb {
+      flex: 0 0 88px;
+      height: 58px;
+      border-radius: 12px;
+      overflow: hidden;
+      border: 1.5px solid rgba(248, 245, 236, 0.18);
+      opacity: 0.58;
+      cursor: pointer;
+      padding: 0;
+      background: #141E1C;
+      transition: opacity 0.2s ease, border-color 0.2s ease, transform 0.2s ease;
+    }
+    .cf-thumb.active {
+      opacity: 1;
+      border-color: var(--gold);
+      transform: translateY(-2px);
+    }
+    .cf-thumb img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    /* Heritage Attractions Grid */
+    .attractions-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 24px;
+    }
+    @media (max-width: 1024px) {
+      .attractions-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+    @media (max-width: 640px) {
+      .attractions-grid { grid-template-columns: minmax(0, 1fr); }
+    }
+    .site-card {
+      border-radius: 26px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.35s var(--ease-liquid), border-color 0.35s ease;
+    }
+    .site-card:hover {
+      transform: translateY(-5px);
+      border-color: rgba(212, 175, 55, 0.55);
+    }
+    .site-media {
+      position: relative;
+      aspect-ratio: 16 / 10;
+      overflow: hidden;
+      background: #12201C;
+    }
+    .site-media img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.7s var(--ease-liquid);
+    }
+    .site-card:hover .site-media img { transform: scale(1.07); }
+    .site-media-scrim {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg, transparent 40%, rgba(11, 18, 16, 0.86) 100%);
+      pointer-events: none;
+    }
+    .site-body {
+      padding: 22px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      flex: 1;
+    }
+    .site-meta {
+      font-size: 0.78rem;
+      color: var(--gold);
+      font-weight: 500;
+    }
+    .site-title {
+      font-family: var(--font-display);
+      font-size: 1.5rem;
+      font-weight: 700;
+      margin: 0;
+      line-height: 1.2;
+    }
+    .site-si {
+      font-size: 0.94rem;
+      color: #DFC77B;
+      margin: 0;
+      font-weight: 600;
+    }
+    .site-desc {
+      font-size: 0.92rem;
+      color: var(--ivory-muted);
+      margin: 0;
+      flex: 1;
+    }
+    .site-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      padding-top: 10px;
+      border-top: 1px solid rgba(248, 245, 236, 0.1);
+    }
+    .site-btn {
+      min-height: 40px;
+      padding: 8px 14px;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      cursor: pointer;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      border: 1px solid rgba(248, 245, 236, 0.2);
+      background: rgba(255, 255, 255, 0.06);
+      white-space: nowrap;
+      transition: background 0.18s ease, border-color 0.18s ease;
+    }
+    .site-btn:hover {
+      background: rgba(212, 175, 55, 0.2);
+      border-color: rgba(212, 175, 55, 0.6);
+    }
+    .site-btn-gold {
+      background: rgba(212, 175, 55, 0.16);
+      border-color: rgba(212, 175, 55, 0.45);
+      color: #F4DE8A;
+    }
+
+    /* History Editorial Chapters */
+    .history-layout {
+      display: grid;
+      grid-template-columns: 310px minmax(0, 1fr);
+      gap: 28px;
+      align-items: start;
+    }
+    @media (max-width: 960px) {
+      .history-layout { grid-template-columns: minmax(0, 1fr); }
+    }
+    .history-tabs {
+      border-radius: 24px;
+      padding: 12px;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+      position: sticky;
+      top: 86px;
+      max-height: calc(100vh - 110px);
+      overflow-y: auto;
+    }
+    @media (max-width: 960px) {
+      .history-tabs {
+        position: static;
+        max-height: none;
+        flex-direction: row;
+        flex-wrap: nowrap;
+        overflow-x: auto;
+        padding: 10px;
+      }
+    }
+    .history-tab {
+      text-align: left;
+      padding: 11px 14px;
+      min-height: 42px;
+      border-radius: 14px;
+      border: 1px solid transparent;
+      background: transparent;
+      color: var(--ivory-muted);
+      font-size: 0.87rem;
+      font-weight: 500;
+      cursor: pointer;
+      transition: background 0.18s ease, color 0.18s ease, border-color 0.18s ease;
+      flex-shrink: 0;
+    }
+    .history-tab:hover {
+      background: rgba(255, 255, 255, 0.06);
+      color: var(--ivory);
+    }
+    .history-tab.active {
+      background: linear-gradient(135deg, rgba(212, 175, 55, 0.22), rgba(16, 43, 36, 0.72));
+      border-color: rgba(212, 175, 55, 0.45);
+      color: var(--ivory);
+      font-weight: 600;
+    }
+    .history-article {
+      border-radius: 28px;
+      padding: 36px;
+    }
+    @media (max-width: 640px) {
+      .history-article { padding: 24px 20px; }
+    }
+    .history-prose {
+      max-width: 68ch;
+      font-size: 1.03rem;
+      color: var(--ivory-muted);
+    }
+    .history-prose p:first-of-type::first-letter {
+      font-family: var(--font-display);
+      font-size: 3.1rem;
+      font-weight: 700;
+      float: left;
+      line-height: 0.86;
+      margin: 4px 12px 0 0;
+      color: var(--gold);
+    }
+
+    /* Animated Historical Timeline */
+    .timeline {
+      position: relative;
+      max-width: 1000px;
+      margin: 0 auto;
+      padding: 12px 0;
+    }
+    .timeline-spine {
+      position: absolute;
+      left: 50%;
+      top: 0;
+      bottom: 0;
+      width: 2px;
+      transform: translateX(-50%);
+      background: rgba(212, 175, 55, 0.16);
+    }
+    .timeline-spine-progress {
+      width: 100%;
+      height: 0%;
+      background: linear-gradient(180deg, var(--gold), var(--bronze), var(--gold));
+      box-shadow: 0 0 14px var(--gold-glow);
+      transition: height 0.25s ease-out;
+    }
+    @media (max-width: 820px) {
+      .timeline-spine { left: 22px; }
+    }
+    .tl-item {
+      position: relative;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 48px;
+      margin-bottom: 40px;
+      align-items: center;
+    }
+    .tl-node {
+      position: absolute;
+      left: 50%;
+      top: 28px;
+      width: 16px;
+      height: 16px;
+      border-radius: 50%;
+      transform: translateX(-50%);
+      background: var(--gold);
+      border: 3px solid var(--forest-deep);
+      box-shadow: 0 0 0 4px rgba(212, 175, 55, 0.24);
+      z-index: 2;
+    }
+    .tl-card {
+      border-radius: 24px;
+      padding: 22px;
+    }
+    .tl-item.is-right .tl-card { grid-column: 2; }
+    .tl-item.is-left .tl-card { grid-column: 1; }
+    .tl-media {
+      border-radius: 16px;
+      overflow: hidden;
+      aspect-ratio: 16 / 9;
+      margin-bottom: 14px;
+      background: #14221E;
+    }
+    .tl-media img { width: 100%; height: 100%; object-fit: cover; }
+    .tl-year {
+      font-size: 0.82rem;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      color: var(--gold);
+      font-variant-numeric: tabular-nums;
+    }
+    .tl-expand {
+      margin-top: 10px;
+      font-size: 0.9rem;
+      color: var(--ivory-muted);
+      display: none;
+    }
+    .tl-expand.open { display: block; }
+    @media (max-width: 820px) {
+      .tl-item {
+        grid-template-columns: 1fr;
+        padding-left: 52px;
+      }
+      .tl-node { left: 22px; }
+      .tl-item.is-right .tl-card,
+      .tl-item.is-left .tl-card { grid-column: 1; }
+    }
+
+    /* Kings Grid */
+    .kings-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 24px;
+    }
+    @media (max-width: 1024px) {
+      .kings-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+    @media (max-width: 640px) {
+      .kings-grid { grid-template-columns: minmax(0, 1fr); }
+    }
+    .king-card {
+      border-radius: 26px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.3s var(--ease-liquid), border-color 0.3s ease;
+    }
+    .king-card:hover {
+      transform: translateY(-4px);
+      border-color: rgba(212, 175, 55, 0.65);
+    }
+    .king-visual {
+      position: relative;
+      aspect-ratio: 4 / 3;
+      background: #13211D;
+      overflow: hidden;
+    }
+    .king-visual img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 22%;
+    }
+    .king-note {
+      position: absolute;
+      bottom: 10px;
+      left: 12px;
+      right: 12px;
+      font-size: 0.72rem;
+      color: var(--ivory);
+      background: rgba(10, 16, 15, 0.76);
+      padding: 5px 10px;
+      border-radius: 10px;
+      border: 1px solid rgba(212, 175, 55, 0.28);
+    }
+    .king-body {
+      padding: 22px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      flex: 1;
+    }
+
+    /* Parakrama Samudra & UNESCO Splits */
+    .split-feature {
+      display: grid;
+      grid-template-columns: 1.15fr 1fr;
+      gap: 32px;
+      align-items: stretch;
+    }
+    @media (max-width: 960px) {
+      .split-feature { grid-template-columns: minmax(0, 1fr); }
+    }
+    .feature-photo-frame {
+      border-radius: 28px;
+      overflow: hidden;
+      position: relative;
+      min-height: 360px;
+      border: 1px solid rgba(212, 175, 55, 0.32);
+    }
+    .feature-photo-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+    .info-panel-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 16px;
+    }
+    @media (max-width: 640px) {
+      .info-panel-grid { grid-template-columns: minmax(0, 1fr); }
+    }
+    .mini-glass-panel {
+      border-radius: 20px;
+      padding: 20px;
+    }
+    .mini-glass-panel h3 {
+      font-family: var(--font-display);
+      font-size: 1.25rem;
+      margin: 0 0 8px;
+      color: var(--gold);
+    }
+    .mini-glass-panel p {
+      margin: 0;
+      font-size: 0.9rem;
+      color: var(--ivory-muted);
+    }
+
+    /* Interactive Map */
+    .map-grid {
+      display: grid;
+      grid-template-columns: 1.35fr 0.95fr;
+      gap: 24px;
+      align-items: stretch;
+    }
+    @media (max-width: 980px) {
+      .map-grid { grid-template-columns: minmax(0, 1fr); }
+    }
+    .map-canvas-wrap {
+      border-radius: 28px;
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+    .svg-map-box {
+      position: relative;
+      border-radius: 20px;
+      overflow: hidden;
+      background: radial-gradient(circle at 30% 45%, #163930 0%, #0D1916 80%);
+      border: 1px solid rgba(212, 175, 55, 0.28);
+    }
+    .svg-map-box svg { width: 100%; height: auto; display: block; }
+    .map-pin { cursor: pointer; transition: transform 0.2s ease; }
+    .map-pin:hover .pin-core { fill: #FFF4CC; }
+    .map-list {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      max-height: 520px;
+      overflow-y: auto;
+      padding-right: 4px;
+    }
+    .map-loc-btn {
+      width: 100%;
+      text-align: left;
+      padding: 13px 16px;
+      border-radius: 16px;
+      border: 1px solid rgba(248, 245, 236, 0.14);
+      background: rgba(255, 255, 255, 0.04);
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      transition: background 0.18s ease, border-color 0.18s ease;
+    }
+    .map-loc-btn.active {
+      background: rgba(212, 175, 55, 0.16);
+      border-color: rgba(212, 175, 55, 0.6);
+    }
+    .osm-frame {
+      width: 100%;
+      height: 240px;
+      border: 1px solid rgba(212, 175, 55, 0.25);
+      border-radius: 18px;
+      background: #102B24;
+    }
+
+    /* Tourist Guide Grid */
+    .guide-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 20px;
+    }
+    @media (max-width: 960px) {
+      .guide-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+    @media (max-width: 640px) {
+      .guide-grid { grid-template-columns: minmax(0, 1fr); }
+    }
+    .guide-card {
+      border-radius: 24px;
+      padding: 24px;
+      min-width: 0;
+    }
+    .guide-card h3 {
+      font-family: var(--font-display);
+      font-size: 1.38rem;
+      margin: 0 0 10px;
+      color: var(--gold);
+    }
+    .guide-card p, .guide-card li {
+      font-size: 0.92rem;
+      color: var(--ivory-muted);
+    }
+    .guide-card ul {
+      margin: 8px 0 0;
+      padding-left: 18px;
+    }
+
+    /* Modals & Lightbox */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 1200;
+      background: rgba(6, 10, 9, 0.84);
+      -webkit-backdrop-filter: blur(12px);
+      backdrop-filter: blur(12px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+    .modal-backdrop.open { display: flex; }
+    .modal-dialog {
+      width: min(880px, 100%);
+      max-height: 90vh;
+      overflow-y: auto;
+      border-radius: 30px;
+      padding: 28px;
+      position: relative;
+      animation: modalPop 0.28s var(--ease-liquid) both;
+    }
+    @keyframes modalPop {
+      from { opacity: 0; transform: scale(0.95) translateY(10px); }
+      to { opacity: 1; transform: scale(1) translateY(0); }
+    }
+    .modal-close {
+      position: sticky;
+      top: 0;
+      margin-left: auto;
+      margin-bottom: -42px;
+      z-index: 5;
+      width: 42px;
+      height: 42px;
+      border-radius: 999px;
+      border: 1px solid rgba(248, 245, 236, 0.34);
+      background: rgba(12, 18, 17, 0.92);
+      color: var(--ivory);
+      font-size: 1.25rem;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.45);
+    }
+    .lightbox-stage {
+      width: min(1140px, 100%);
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      align-items: center;
+    }
+    .lightbox-img-wrap {
+      position: relative;
+      width: 100%;
+      max-height: 70vh;
+      border-radius: 24px;
+      overflow: hidden;
+      border: 1px solid rgba(212, 175, 55, 0.45);
+      background: #0D1412;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .lightbox-img-wrap img {
+      max-height: 70vh;
+      width: auto;
+      max-width: 100%;
+      object-fit: contain;
+    }
+
+    /* Footer & Back-to-top */
+    footer.site-footer {
+      background: linear-gradient(180deg, rgba(16, 43, 36, 0.35), rgba(8, 12, 11, 0.98));
+      border-top: 1px solid rgba(212, 175, 55, 0.25);
+      padding: 64px 0 36px;
+    }
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.4fr 1fr 1fr;
+      gap: 32px;
+    }
+    @media (max-width: 820px) {
+      .footer-grid { grid-template-columns: minmax(0, 1fr); }
+    }
+    .footer-links {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .footer-links a {
+      color: var(--ivory-muted);
+      text-decoration: none;
+      font-size: 0.92rem;
+    }
+    .footer-links a:hover { color: var(--gold); }
+    #back-to-top {
+      position: fixed;
+      right: 20px;
+      bottom: 22px;
+      z-index: 800;
+      width: 48px;
+      height: 48px;
+      border-radius: 999px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      opacity: 0;
+      visibility: hidden;
+      transform: translateY(12px);
+      transition: opacity 0.25s ease, transform 0.25s ease, visibility 0.25s ease;
+    }
+    #back-to-top.visible {
+      opacity: 1;
+      visibility: visible;
+      transform: translateY(0);
+    }
+
+    /* Scroll Reveal */
+    .reveal {
+      opacity: 1;
+      transform: translateY(0);
+      transition: opacity 0.65s var(--ease-liquid), transform 0.65s var(--ease-liquid);
+    }
+    .reveal-ready .reveal:not(.is-visible) {
+      opacity: 0;
+      transform: translateY(22px);
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+      }
+      .cf-card { transition: none !important; }
+    }
+  </style>
+</head>
+<body>
+  <!-- Loading Curtain -->
+  <div id="page-loader" aria-hidden="true">
+    <div class="loader-ring"></div>
+    <div style="font-family: var(--font-display); letter-spacing: 0.28em; font-size: 1.1rem; color: var(--gold);">POLONNARUWA</div>
+  </div>
+
+  <!-- Floating Apple Liquid Glass Navigation -->
+  <header class="nav-shell" id="main-nav">
+    <a href="#home" class="nav-brand">POLONNARUWA<span>.</span></a>
+    <nav class="nav-links" aria-label="Primary Navigation">
+      <a href="#home" class="nav-link active" data-i18n="nav.home" data-section="home">Home</a>
+      <a href="#history" class="nav-link" data-i18n="nav.history" data-section="history">History</a>
+      <a href="#kings" class="nav-link" data-i18n="nav.kings" data-section="kings">Kings</a>
+      <a href="#sites" class="nav-link" data-i18n="nav.sites" data-section="sites">Heritage Sites</a>
+      <a href="#gallery" class="nav-link" data-i18n="nav.gallery" data-section="gallery">Photo Gallery</a>
+      <a href="#engineering" class="nav-link" data-i18n="nav.engineering" data-section="engineering">Ancient Engineering</a>
+      <a href="#map" class="nav-link" data-i18n="nav.map" data-section="map">Interactive Map</a>
+      <a href="#guide" class="nav-link" data-i18n="nav.guide" data-section="guide">Travel Guide</a>
+      <a href="#unesco" class="nav-link" data-i18n="nav.about" data-section="unesco">About</a>
+    </nav>
+    <div class="nav-actions">
+      <div class="lang-switch" role="group" aria-label="Language Switcher">
+        <button type="button" class="lang-btn active" data-lang="en" aria-pressed="true">EN</button>
+        <button type="button" class="lang-btn" data-lang="si" aria-pressed="false">සිං</button>
+      </div>
+      <button type="button" class="nav-hamburger" id="nav-toggle" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-drawer">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <nav class="mobile-drawer liquid-glass-gold glass-frosted" id="mobile-drawer" aria-label="Mobile Navigation">
+    <a href="#home" data-i18n="nav.home" data-section="home">Home</a>
+    <a href="#history" data-i18n="nav.history" data-section="history">History</a>
+    <a href="#kings" data-i18n="nav.kings" data-section="kings">Kings</a>
+    <a href="#sites" data-i18n="nav.sites" data-section="sites">Heritage Sites</a>
+    <a href="#gallery" data-i18n="nav.gallery" data-section="gallery">Photo Gallery</a>
+    <a href="#engineering" data-i18n="nav.engineering" data-section="engineering">Ancient Engineering</a>
+    <a href="#map" data-i18n="nav.map" data-section="map">Interactive Map</a>
+    <a href="#guide" data-i18n="nav.guide" data-section="guide">Travel Guide</a>
+    <a href="#unesco" data-i18n="nav.about" data-section="unesco">About</a>
+  </nav>
+
+  <main>
+    <!-- 3. Cinematic Hero -->
+    <section class="hero" id="home">
+      <div class="hero-bg">
+        <img
+          src="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Polonnaruwa_Vatadage_01.JPG/1280px-Polonnaruwa_Vatadage_01.JPG"
+          alt="Ancient Polonnaruwa Vatadage circular stone relic house illuminated by warm morning light"
+          referrerpolicy="no-referrer"
+          onerror="window.handleImgError && window.handleImgError(this, 'Polonnaruwa Vatadage', 'පොළොන්නරුව වටදාගෙය')"
+        />
+      </div>
+      <div class="hero-scrim" aria-hidden="true"></div>
+      <div class="hero-particles" id="hero-particles" aria-hidden="true"></div>
+
+      <div class="hero-content">
+        <p class="hero-kicker" data-i18n="hero.kicker">UNESCO World Heritage City · North Central Province, Sri Lanka</p>
+        <h1 class="hero-title">POLONNARUWA</h1>
+        <p class="hero-subtitle-en" data-i18n="hero.subtitle">The Ancient Royal Kingdom of Sri Lanka</p>
+        <div class="hero-sinhala-wrap">
+          <p class="hero-si-main">පොළොන්නරුව</p>
+          <p class="hero-si-sub">ශ්‍රී ලංකාවේ පුරාණ රාජකීය අගනුවර</p>
+        </div>
+        <p class="hero-tagline" data-i18n="hero.tagline">Discover the Timeless Legacy of an Ancient Kingdom.</p>
+        <div class="hero-cta-row">
+          <a href="#sites" class="glass-btn glass-btn-primary" data-i18n="hero.cta1">Explore Polonnaruwa</a>
+          <a href="#history" class="glass-btn" data-i18n="hero.cta2">Discover History</a>
+          <a href="#gallery" class="glass-btn" data-i18n="hero.cta3">Photo Gallery</a>
+          <a href="#map" class="glass-btn" data-i18n="hero.cta4">Heritage Sites</a>
+        </div>
+      </div>
+
+      <a href="#gallery" class="scroll-indicator" aria-label="Scroll to Photo Gallery">
+        <span class="scroll-mouse"><span class="scroll-wheel"></span></span>
+        <span data-i18n="hero.scroll">Scroll to Explore</span>
+      </a>
+    </section>
+
+    <!-- 4. Automatic Cinematic 3D Coverflow Photo Gallery -->
+    <section class="band band-alt" id="gallery">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="section-kicker" data-i18n="gallery.kicker">Cinematic 3D Coverflow Archive</p>
+          <h2 class="section-title" data-i18n="gallery.title">POLONNARUWA PHOTO GALLERY</h2>
+          <p class="section-subtitle-si">පොළොන්නරුව ඡායාරූප ගැලරිය</p>
+          <p class="section-lead" data-i18n="gallery.lead">Twenty monumental landmarks of the medieval capital in a continuous 3D exhibition. Click any centre photograph for fullscreen inspection, or drag, swipe, and use arrow keys.</p>
+        </div>
+
+        <div class="coverflow-wrapper" id="coverflow-wrapper">
+          <div class="coverflow-stage" id="coverflow-stage" role="region" aria-roledescription="carousel" aria-label="Polonnaruwa 3D Photo Gallery"></div>
+
+          <div class="cf-caption-panel liquid-glass-gold glass-frosted glass-sheen">
+            <div style="display:flex; flex-wrap:wrap; justify-content:space-between; gap:10px; align-items:baseline;">
+              <div>
+                <div class="cf-card-num" id="cf-counter">01 / 20</div>
+                <h3 id="cf-active-title" style="font-family:var(--font-display); font-size:1.85rem; margin:4px 0 2px; color:var(--ivory);">Gal Vihara</h3>
+                <p id="cf-active-si" style="margin:0; font-size:1rem; color:var(--gold); font-weight:600;">ගල් විහාරය</p>
+              </div>
+              <div id="cf-active-credit" style="font-size:0.78rem; color:var(--ivory-subtle);"></div>
+            </div>
+            <p id="cf-active-desc" style="margin:12px 0 0; font-size:0.95rem; color:var(--ivory-muted);"></p>
+
+            <div class="cf-progress-track" aria-hidden="true">
+              <div class="cf-progress-fill" id="cf-progress-fill"></div>
+            </div>
+
+            <div class="cf-controls">
+              <div class="cf-btn-group">
+                <button type="button" class="glass-btn" id="cf-prev-btn" aria-label="Previous photograph">
+                  <span aria-hidden="true">&#8592;</span>
+                  <span data-i18n="gallery.prev">Previous</span>
+                </button>
+                <button type="button" class="glass-btn" id="cf-play-btn" aria-label="Pause slideshow">
+                  <span id="cf-play-icon" aria-hidden="true">&#10074;&#10074;</span>
+                  <span id="cf-play-label" data-i18n="gallery.pause">Pause</span>
+                </button>
+                <button type="button" class="glass-btn" id="cf-next-btn" aria-label="Next photograph">
+                  <span data-i18n="gallery.next">Next</span>
+                  <span aria-hidden="true">&#8594;</span>
+                </button>
+              </div>
+              <div class="cf-btn-group">
+                <button type="button" class="glass-btn" id="cf-dir-btn" aria-label="Toggle direction">
+                  <span data-i18n="gallery.direction">Flow: Right to Left</span>
+                </button>
+                <button type="button" class="glass-btn glass-btn-primary" id="cf-fullscreen-btn" data-i18n="gallery.fullscreen">Fullscreen Viewer</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="cf-thumb-strip" id="cf-thumb-strip" aria-label="Gallery Thumbnails"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Heritage Attractions Section -->
+    <section class="band" id="sites">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="section-kicker" data-i18n="sites.kicker">Sacred Precincts & Royal Monuments</p>
+          <h2 class="section-title" data-i18n="sites.title">Heritage Attractions of Polonnaruwa</h2>
+          <p class="section-subtitle-si">පොළොන්නරුවේ ඓතිහාසික උරුම ස්ථාන</p>
+          <p class="section-lead" data-i18n="sites.lead">Explore the granite shrines, circular relic houses, lotus baths, and royal palaces that define Sri Lanka's second medieval capital.</p>
+        </div>
+
+        <div class="attractions-grid" id="attractions-grid"></div>
+      </div>
+    </section>
+    <!-- 6. Complete Polonnaruwa History (16 Topics) -->
+    <section class="band band-alt" id="history">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="section-kicker" data-i18n="history.kicker">Chronicles of Pulathisipura</p>
+          <h2 class="section-title" data-i18n="history.title">Complete History of Polonnaruwa</h2>
+          <p class="section-subtitle-si">පොළොන්නරුවේ සම්පූර්ණ ඉතිහාසය</p>
+          <p class="section-lead" data-i18n="history.lead">From an ancient strategic outpost along the Mahaweli frontier to the cosmopolitan jewel of twelfth-century South Asia.</p>
+        </div>
+
+        <div class="history-layout">
+          <div class="history-tabs liquid-glass" id="history-tabs" role="tablist" aria-label="Historical Topics"></div>
+          <article class="history-article liquid-glass-gold glass-sheen" id="history-article" role="tabpanel" aria-live="polite"></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. Animated Historical Timeline -->
+    <section class="band" id="timeline">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="section-kicker" data-i18n="timeline.kicker">Chronological Turning Points</p>
+          <h2 class="section-title" data-i18n="timeline.title">Animated Historical Timeline</h2>
+          <p class="section-subtitle-si">ඓතිහාසික කාලරේඛාව</p>
+          <p class="section-lead" data-i18n="timeline.lead">Trace the transformation of Polonnaruwa from early settlements and Chola rule through its Golden Age to UNESCO preservation in 1982.</p>
+        </div>
+
+        <div class="timeline" id="timeline-root">
+          <div class="timeline-spine" aria-hidden="true">
+            <div class="timeline-spine-progress" id="timeline-progress"></div>
+          </div>
+          <div id="timeline-items"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. Kings of Polonnaruwa -->
+    <section class="band band-alt" id="kings">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="section-kicker" data-i18n="kings.kicker">Sovereigns & Patronage</p>
+          <h2 class="section-title" data-i18n="kings.title">Monarchs of Polonnaruwa</h2>
+          <p class="section-subtitle-si">පොළොන්නරු රාජධානියේ රජවරු සහ රැජිනියන්</p>
+          <p class="section-lead" data-i18n="kings.lead">The rulers who unified the island, engineered vast hydraulic reservoirs, and raised monumental architecture in stone and brick.</p>
+        </div>
+
+        <div class="kings-grid" id="kings-grid"></div>
+      </div>
+    </section>
+
+    <!-- 9. Parakrama Samudra Section -->
+    <section class="band" id="engineering">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="section-kicker" data-i18n="samudra.kicker">Hydraulic Civilization</p>
+          <h2 class="section-title" data-i18n="samudra.title">Parakrama Samudra — The Inland Sea</h2>
+          <p class="section-subtitle-si">පරාක්‍රම සමුද්‍රය සහ පුරාණ වාරි තාක්ෂණය</p>
+          <p class="section-lead" data-i18n="samudra.lead">King Parakramabahu I famously declared that not even a single drop of rainwater should flow into the ocean without serving the people.</p>
+        </div>
+
+        <div class="split-feature">
+          <div class="feature-photo-frame liquid-glass">
+            <img
+              src="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Reflection_of_the_sky_in_Parakrama_Samudraya.jpg/1280px-Reflection_of_the_sky_in_Parakrama_Samudraya.jpg"
+              alt="Calm waters of Parakrama Samudra reflecting golden sunlight in Polonnaruwa"
+              loading="lazy"
+              referrerpolicy="no-referrer"
+              onerror="window.handleImgError && window.handleImgError(this, 'Parakrama Samudra', 'පරාක්‍රම සමුද්‍රය')"
+            />
+          </div>
+
+          <div class="info-panel-grid" id="samudra-panels"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 10. UNESCO World Heritage Section -->
+    <section class="band band-alt" id="unesco">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="section-kicker" data-i18n="unesco.kicker">Global Cultural Recognition · 1982</p>
+          <h2 class="section-title" data-i18n="unesco.title">UNESCO World Heritage Site</h2>
+          <p class="section-subtitle-si">යුනෙස්කෝ ලෝක උරුම පොළොන්නරුව (1982)</p>
+          <p class="section-lead" data-i18n="unesco.lead">Inscribed on the UNESCO World Heritage List in 1982 as the Ancient City of Polonnaruwa for its outstanding universal architectural and hydraulic testimony.</p>
+        </div>
+
+        <div class="split-feature">
+          <div class="info-panel-grid" id="unesco-panels"></div>
+
+          <div class="feature-photo-frame liquid-glass">
+            <img
+              src="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/20160124_Sri_Lanka_3769_Polonnaruwa_sRGB_%2825144212713%29.jpg/1280px-20160124_Sri_Lanka_3769_Polonnaruwa_sRGB_%2825144212713%29.jpg"
+              alt="Gal Vihara granite sculptures protected within the Ancient City of Polonnaruwa UNESCO zone"
+              loading="lazy"
+              referrerpolicy="no-referrer"
+              onerror="window.handleImgError && window.handleImgError(this, 'Ancient City of Polonnaruwa', 'පොළොන්නරුව ලෝක උරුම නගරය')"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- 11. Interactive Archaeological Map -->
+    <section class="band" id="map">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="section-kicker" data-i18n="map.kicker">Geographic Orientation & Navigation</p>
+          <h2 class="section-title" data-i18n="map.title">Interactive Polonnaruwa Map</h2>
+          <p class="section-subtitle-si">පොළොන්නරුව අන්තර්ක්‍රියාකාරී සිතියම</p>
+          <p class="section-lead" data-i18n="map.lead">Select any monument on the interactive map or directory below to inspect its position along the north–south archaeological axis and open direct Google Maps navigation.</p>
+        </div>
+
+        <div class="map-grid">
+          <div class="map-canvas-wrap liquid-glass-gold">
+            <div class="svg-map-box">
+              <svg id="arch-map-svg" viewBox="0 0 900 540" role="img" aria-label="Interactive archaeological map of Polonnaruwa landmarks">
+                <defs>
+                  <linearGradient id="tankGrad" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0%" stop-color="#1A5A50" stop-opacity="0.82"/>
+                    <stop offset="100%" stop-color="#0D312C" stop-opacity="0.95"/>
+                  </linearGradient>
+                  <pattern id="gridPat" width="45" height="45" patternUnits="userSpaceOnUse">
+                    <path d="M 45 0 L 0 0 0 45" fill="none" stroke="rgba(212,175,55,0.08)" stroke-width="1"/>
+                  </pattern>
+                </defs>
+                <rect width="900" height="540" fill="url(#gridPat)" />
+                <!-- Parakrama Samudra contour -->
+                <path d="M 40 240 C 120 220, 220 265, 255 340 C 285 405, 240 500, 120 515 C 45 520, 25 410, 40 240 Z" fill="url(#tankGrad)" stroke="rgba(212,175,55,0.35)" stroke-width="1.5"/>
+                <text x="125" y="395" fill="rgba(248,245,236,0.72)" font-size="13" font-family="Plus Jakarta Sans, sans-serif" text-anchor="middle">Parakrama Samudra</text>
+                <!-- Main Heritage Spine Road -->
+                <path d="M 330 475 Q 445 360 475 265 T 555 65" fill="none" stroke="rgba(212,175,55,0.28)" stroke-width="3" stroke-dasharray="6 6"/>
+                <g id="svg-map-pins"></g>
+              </svg>
+            </div>
+
+            <div class="liquid-glass" style="border-radius:18px; padding:18px; display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:14px;">
+              <div>
+                <div id="map-selected-coords" style="font-size:0.78rem; color:var(--gold); font-variant-numeric:tabular-nums;"></div>
+                <h3 id="map-selected-title" style="font-family:var(--font-display); font-size:1.55rem; margin:2px 0;">Gal Vihara</h3>
+                <p id="map-selected-si" style="margin:0; font-size:0.95rem; color:var(--ivory-muted);">ගල් විහාරය</p>
+              </div>
+              <a id="map-selected-gmaps" href="https://www.google.com/maps/dir/?api=1&destination=7.9658,81.0052" target="_blank" rel="noopener noreferrer" class="glass-btn glass-btn-primary" data-i18n="map.directions">Get Directions (Google Maps)</a>
+            </div>
+
+            <iframe
+              class="osm-frame"
+              title="OpenStreetMap of Polonnaruwa, Sri Lanka"
+              loading="lazy"
+              src="https://www.openstreetmap.org/export/embed.html?bbox=80.9780%2C7.9250%2C81.0280%2C7.9780&layer=mapnik&marker=7.9403%2C81.0188"
+            ></iframe>
+          </div>
+
+          <div class="liquid-glass" style="border-radius:28px; padding:22px; display:flex; flex-direction:column; gap:14px;">
+            <h3 style="font-family:var(--font-display); font-size:1.5rem; margin:0; color:var(--gold);" data-i18n="map.directory">Key Heritage Coordinates</h3>
+            <div class="map-list" id="map-list"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 12. Tourist Information / Travel Guide -->
+    <section class="band band-alt" id="guide">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="section-kicker" data-i18n="guide.kicker">Visitor Planning & Cultural Etiquette</p>
+          <h2 class="section-title" data-i18n="guide.title">Polonnaruwa Travel Guide</h2>
+          <p class="section-subtitle-si">සංචාරක තොරතුරු සහ මාර්ගෝපදේශ</p>
+          <p class="section-lead" data-i18n="guide.lead">Practical, respectful guidance for exploring the sprawling archaeological zone comfortably—check official Sri Lankan heritage portals prior to arrival for current admission schedules.</p>
+        </div>
+
+        <div class="guide-grid" id="guide-grid"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 16. Dark Glass Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div style="font-family:var(--font-display); font-size:1.85rem; font-weight:700; letter-spacing:0.14em; color:var(--ivory);">POLONNARUWA</div>
+          <p style="margin:6px 0 4px; color:#EFE5C6; font-family:var(--font-display); font-size:1.15rem;" data-i18n="footer.subtitle">The Ancient Royal Kingdom of Sri Lanka</p>
+          <p style="margin:0 0 16px; color:var(--gold); font-weight:600; font-size:0.95rem;">පොළොන්නරුව – ශ්‍රී ලංකාවේ පුරාණ රාජකීය අගනුවර</p>
+          <p style="margin:0; font-size:0.88rem; color:var(--ivory-muted); max-width:44ch;" data-i18n="footer.blurb">Preserving the memory of Sri Lanka's medieval capital, sacred stone sanctuaries, and hydraulic civilization.</p>
+        </div>
+
+        <div>
+          <h3 style="font-family:var(--font-display); font-size:1.2rem; color:var(--gold); margin:0 0 14px;" data-i18n="footer.quick">Quick Navigation</h3>
+          <div class="footer-links">
+            <a href="#home" data-i18n="nav.home">Home</a>
+            <a href="#history" data-i18n="nav.history">History</a>
+            <a href="#kings" data-i18n="nav.kings">Kings</a>
+            <a href="#sites" data-i18n="nav.sites">Heritage Sites</a>
+            <a href="#gallery" data-i18n="nav.gallery">Photo Gallery</a>
+            <a href="#map" data-i18n="nav.map">Interactive Map</a>
+            <a href="#guide" data-i18n="nav.guide">Travel Guide</a>
+          </div>
+        </div>
+
+        <div>
+          <h3 style="font-family:var(--font-display); font-size:1.2rem; color:var(--gold); margin:0 0 14px;" data-i18n="footer.sites">Key Monuments</h3>
+          <div class="footer-links" style="margin-bottom:20px;">
+            <a href="#sites" data-open-site="gal-vihara" data-i18n="mon.galvihara">Gal Vihara</a>
+            <a href="#sites" data-open-site="vatadage" data-i18n="mon.vatadage">Polonnaruwa Vatadage</a>
+            <a href="#sites" data-open-site="royal-palace" data-i18n="mon.palace">Royal Palace</a>
+            <a href="#sites" data-open-site="parakrama-samudra" data-i18n="mon.samudra">Parakrama Samudra</a>
+          </div>
+          <div class="lang-switch" role="group" aria-label="Footer Language Switcher">
+            <button type="button" class="lang-btn active" data-lang="en">EN</button>
+            <button type="button" class="lang-btn" data-lang="si">සිං</button>
+          </div>
+        </div>
+      </div>
+
+      <hr class="hairline-divider" />
+
+      <div style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:12px; font-size:0.86rem; color:var(--ivory-muted);">
+        <div>Designed &amp; Developed by <strong style="color:var(--gold);">RUSIRU CREATIVES – RUSIRU THANUJA</strong></div>
+        <div>Email: <a href="mailto:rusirucreatives@gmail.com" style="color:var(--ivory); text-decoration:underline;">rusirucreatives@gmail.com</a></div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back-to-top Liquid Glass Button -->
+  <button type="button" id="back-to-top" class="liquid-glass-gold glass-frosted" aria-label="Back to top">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="18 15 12 9 6 15"/></svg>
+  </button>
+
+  <!-- Attraction Detail Modal -->
+  <div class="modal-backdrop" id="site-modal" role="dialog" aria-modal="true" aria-labelledby="modal-site-title">
+    <div class="modal-dialog liquid-glass-gold glass-frosted">
+      <button type="button" class="modal-close" id="site-modal-close" aria-label="Close details">&times;</button>
+      <div id="site-modal-body"></div>
+    </div>
+  </div>
+
+  <!-- Fullscreen Gallery Lightbox -->
+  <div class="modal-backdrop" id="gallery-lightbox" role="dialog" aria-modal="true" aria-labelledby="lb-title">
+    <div class="lightbox-stage">
+      <div style="width:100%; display:flex; justify-content:space-between; align-items:center; gap:12px;">
+        <div id="lb-counter" style="font-size:0.85rem; color:var(--gold); font-weight:600; font-variant-numeric:tabular-nums;">01 / 20</div>
+        <button type="button" class="modal-close" id="lb-close" aria-label="Close fullscreen gallery" style="position:static; float:none;">&times;</button>
+      </div>
+      <div class="lightbox-img-wrap">
+        <img id="lb-img" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="Fullscreen gallery photograph" referrerpolicy="no-referrer" />
+      </div>
+      <div class="liquid-glass-gold" style="width:100%; border-radius:22px; padding:18px 22px; display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:16px;">
+        <div style="flex:1; min-width:240px;">
+          <h3 id="lb-title" style="font-family:var(--font-display); font-size:1.6rem; margin:0;"></h3>
+          <p id="lb-si" style="margin:2px 0 6px; color:var(--gold); font-weight:600;"></p>
+          <p id="lb-desc" style="margin:0; font-size:0.9rem; color:var(--ivory-muted);"></p>
+          <p id="lb-credit" style="margin:6px 0 0; font-size:0.76rem; color:var(--ivory-subtle);"></p>
+        </div>
+        <div style="display:flex; gap:10px;">
+          <button type="button" class="glass-btn" id="lb-prev" aria-label="Previous fullscreen photo">&#8592; <span data-i18n="gallery.prev">Previous</span></button>
+          <button type="button" class="glass-btn glass-btn-primary" id="lb-next" aria-label="Next fullscreen photo"><span data-i18n="gallery.next">Next</span> &#8594;</button>
+        </div>
+      </div>
+    </div>
+  </div>
+  <script>
+  (function() {
+    "use strict";
+
+    // Resilient SVG Architectural Fallback for offline or blocked image states
+    window.makeFallbackDataUri = function(titleEn, titleSi) {
+      const safeEn = String(titleEn || "Polonnaruwa Heritage").replace(/[<>&"]/g, "");
+      const safeSi = String(titleSi || "පොළොන්නරුව උරුමය").replace(/[<>&"]/g, "");
+      const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750">
+        <defs>
+          <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0%" stop-color="#102B24"/>
+            <stop offset="55%" stop-color="#13221E"/>
+            <stop offset="100%" stop-color="#101514"/>
+          </linearGradient>
+        </defs>
+        <rect width="1200" height="750" fill="url(#bg)"/>
+        <circle cx="600" cy="300" r="190" fill="none" stroke="#D4AF37" stroke-opacity="0.28" stroke-width="2"/>
+        <path d="M510 410 L600 220 L690 410 Z" fill="none" stroke="#D4AF37" stroke-opacity="0.55" stroke-width="2.5"/>
+        <rect x="470" y="410" width="260" height="16" rx="4" fill="#D4AF37" fill-opacity="0.35"/>
+        <text x="600" y="485" text-anchor="middle" fill="#F8F5EC" font-family="Georgia, serif" font-size="38" font-weight="bold">${safeEn}</text>
+        <text x="600" y="535" text-anchor="middle" fill="#D4AF37" font-family="sans-serif" font-size="24">${safeSi}</text>
+      </svg>`;
+      return "data:image/svg+xml;charset=UTF-8," + encodeURIComponent(svg);
+    };
+
+    window.handleImgError = function(imgEl, titleEn, titleSi) {
+      if (imgEl.dataset.fallbackApplied === "1") return;
+      imgEl.dataset.fallbackApplied = "1";
+      imgEl.src = window.makeFallbackDataUri(titleEn, titleSi);
+    };
+
+    // =========================================================================
+    // CENTRAL GALLERY DATA ARRAY (Easily extensible: add new objects here)
+    // All 20 items use verified Wikimedia Commons photographs of Polonnaruwa.
+    // =========================================================================
+    const GALLERY_DATA = [
+      {
+        id: "gal-vihara",
+        title: { en: "Gal Vihara", si: "ගල් විහාරය" },
+        desc: {
+          en: "Carved from a single granite cliff during the reign of King Parakramabahu I, featuring four monumental Buddha statues in seated, cavern, standing, and 14-metre reclining postures.",
+          si: "පළමුවන පරාක්‍රමබාහු රජතුමාගේ කාලයේ තනි කළුගල් පර්වතයක නෙළන ලද හිඳි, විද්‍යාධර ගුහා, හිටි සහ අඩි 46ක සැතපෙන බුද්ධ ප්‍රතිමා හතරකින් සමන්විත උත්තරාරාමයයි."
+        },
+        src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Polonnaruwa_0355.jpg/1280px-Polonnaruwa_0355.jpg",
+        credit: "Photo: Michael Gunther · CC BY-SA 4.0 (Wikimedia Commons)"
+      },
+      {
+        id: "vatadage",
+        title: { en: "Polonnaruwa Vatadage", si: "පොළොන්නරුව වටදාගෙය" },
+        desc: {
+          en: "The crowning jewel of the Sacred Quadrangle (Dalada Maluva), a circular stone relic house with four cardinal entrances, finely carved moonstones, guardstones, and seated Buddhas.",
+          si: "දළදා මළුවේ මුදුන් මල්කඩ වන වටදාගෙය සිව් දිශාවට විවෘත දොරටු, සඳකඩපහණ, මුරගල් සහ ධ්‍යාන මුද්‍රා බුද්ධ ප්‍රතිමා හතරකින් යුත් වෘත්තාකාර ධාතු මන්දිරයකි."
+        },
+        src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Polonnaruwa_0272.jpg/1280px-Polonnaruwa_0272.jpg",
+        credit: "Photo: Michael Gunther · CC BY-SA 4.0 (Wikimedia Commons)"
+      },
+      {
+        id: "royal-palace",
+        title: { en: "Royal Palace of King Parakramabahu", si: "මහා පරාක්‍රමබාහු රජ මාලිගය" },
+        desc: {
+          en: "Once celebrated in the Culavamsa as the seven-storied Vaijayanta Pasada with a thousand chambers, its massive brick walls still preserve beam sockets of upper timber floors.",
+          si: "මහා වංශයේ සඳහන් පරිදි මහල් හතකින් හා කාමර දහසකින් සමන්විත වූ වෛජයන්ත ප්‍රාසාදයේ දැවැන්ත ගඩොල් බිත්ති සහ උඩුමහල් දැව බාල්ක සිදුරු අදටත් දක්නට ලැබේ."
+        },
+        src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/20160124_Sri_Lanka_3733_Polonnaruwa_sRGB_%2825770864305%29.jpg/1280px-20160124_Sri_Lanka_3733_Polonnaruwa_sRGB_%2825770864305%29.jpg",
+        credit: "Photo: Dan Lundberg · CC BY-SA 2.0 (Wikimedia Commons)"
+      },
+      {
+        id: "rankoth-vehera",
+        title: { en: "Rankoth Vehera", si: "රන්කොත් වෙහෙර" },
+        desc: {
+          en: "Standing 55 metres tall, Polonnaruwa's largest stupa was commissioned by King Nissanka Malla in the classic bubble-shaped Anuradhapura tradition.",
+          si: "මීටර් 55ක් උස පොළොන්නරුවේ විශාලතම දාගැබ වන මෙය නිශ්ශංකමල්ල රජතුමා විසින් අනුරාධපුර සම්ප්‍රදායට අනුව ඉදිකරවන ලදී."
+        },
+        src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Polonnaruwa_0320.jpg/1280px-Polonnaruwa_0320.jpg",
+        credit: "Photo: Michael Gunther · CC BY-SA 4.0 (Wikimedia Commons)"
+      },
+      {
+        id: "kiri-vehera",
+        title: { en: "Kiri Vehera", si: "කිරි වෙහෙර" },
+        desc: {
+          en: "Built within the Alahana Pirivena complex under King Parakramabahu I, Kiri Vehera retains fragments of its original luminous white lime plaster after eight centuries.",
+          si: "ආලාහන පිරිවෙන් සංකීර්ණයේ පිහිටි මෙම ස්තූපය සියවස් අටකට පසුවත් මුල් සුදු හුණු බදාම කොටස් රැකගෙන සිටින බැවින් 'කිරි වෙහෙර' ලෙස හැඳින්වේ."
+        },
+        src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Kiri_Vihara_01.jpg/1280px-Kiri_Vihara_01.jpg",
+        credit: "Photo: Bernard Gagnon · CC BY-SA 3.0 (Wikimedia Commons)"
+      },
+      {
+        id: "lankatilaka",
+        title: { en: "Lankatilaka Vihara", si: "ලංකාතිලක පිළිමගෙය" },
+        desc: {
+          en: "Monumental brick gedige temple rising nearly 17 metres above the Alahana Pirivena terrace, housing a towering standing Buddha statue framed by soaring sculpted piers.",
+          si: "ආලාහන පිරිවෙනේ පිහිටි මීටර් 17ක් පමණ උස දැවැන්ත ගඩොල් ගෙඩිගේ විහාරය තුළ අතිවිශාල හිටි බුද්ධ ප්‍රතිමාවක් තැන්පත් කර ඇත."
+        },
+        src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Polonnaruwa_0335.jpg/1280px-Polonnaruwa_0335.jpg",
+        credit: "Photo: Michael Gunther · CC BY-SA 4.0 (Wikimedia Commons)"
+      },
+      {
+        id: "tivanka",
+        title: { en: "Tivanka Pilimage", si: "තිවංක පිළිමගෙය" },
+        desc: {
+          en: "Renowned both for its graceful thrice-bent standing Buddha image and for the finest surviving Polonnaruwa-era Jataka frescoes adorning its interior brick walls.",
+          si: "ස්ථාන තුනකින් නැවුණු බුද්ධ ප්‍රතිමාවත්, ඇතුළත බිත්තිවල ඇති පොළොන්නරු යුගයේ සුප්‍රසිද්ධ ජාතක කතා බිතුසිතුවමුත් නිසා ලොව පුරා ප්‍රකටය."
+        },
+        src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Polonnaruwa_0370.jpg/1280px-Polonnaruwa_0370.jpg",
+        credit: "Photo: Michael Gunther · CC BY-SA 4.0 (Wikimedia Commons)"
+      },
+      {
+        id: "parakrama-samudra",
+        title: { en: "Parakrama Samudra", si: "පරාක්‍රම සමුද්‍රය" },
+        desc: {
+          en: "An immense 12th-century man-made inland sea uniting five earlier reservoirs across a 14-kilometre embankment to sustain Polonnaruwa's rice plains.",
+          si: "පැරණි වැව් පහක් එක් කරමින් කිලෝමීටර් 14ක වැව් බැම්මකින් නිර්මාණය කළ මහා පරාක්‍රමබාහු රජුගේ අසමසම වාරි කර්මාන්තයයි."
+        },
+        src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Reflection_of_the_sky_in_Parakrama_Samudraya.jpg/1280px-Reflection_of_the_sky_in_Parakrama_Samudraya.jpg",
+        credit: "Photo: Wikimedia Commons Contributor · CC BY-SA"
+      },
+      {
+        id: "nissanka-latha",
+        title: { en: "Nissanka Latha Mandapaya", si: "නිශ්ශංක ලතා මණ්ඩපය" },
+        desc: {
+          en: "Unique stone pavilion built by King Nissanka Malla featuring curved granite pillars sculpted as swaying lotus stems crowned with opening lotus buds.",
+          si: "නිශ්ශංකමල්ල රජතුමා පිරිත් ශ්‍රවණය කිරීම සඳහා තැනූ නැමුණු නෙළුම් දඬු හැඩැති කළුගල් කුළුණු සහිත ලොව අද්විතීය මණ්ඩපයයි."
+        },
+        src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/20160124_Sri_Lanka_3748_crop_Polonnaruwa_sRGB_%2825770839665%29.jpg/1280px-20160124_Sri_Lanka_3748_crop_Polonnaruwa_sRGB_%2825770839665%29.jpg",
+        credit: "Photo: Dan Lundberg · CC BY-SA 2.0 (Wikimedia Commons)"
+      },
+      {
+        id: "nelum-pokuna",
+        title: { en: "Nelum Pokuna", si: "නෙළුම් පොකුණ" },
+        desc: {
+          en: "An exquisite twelfth-century royal and monastic stone bathing pool carved as five concentric tiers of an eight-petalled blossoming lotus.",
+          si: "පෙති අටකින් යුත් පිපුණු නෙළුම් මලක ආකාරයට කළුගල් පුවරු පහළට බැස යන ලෙස නිමවන ලද පුරාණ රාජකීය හා සංඝ ස්නාන පොකුණයි."
+        },
+        src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Nelum_Pokuna_%28Lotus_Pond%29.jpg/1280px-Nelum_Pokuna_%28Lotus_Pond%29.jpg",
+        credit: "Photo: lelebella · CC BY 2.0 (Wikimedia Commons)"
+      },
+      {
+        id: "sathmahal-prasada",
+        title: { en: "Sathmahal Prasada", si: "සත්මහල් ප්‍රාසාදය" },
+        desc: {
+          en: "An intriguing seven-tiered stepped brick pyramid in the Sacred Quadrangle, reflecting Polonnaruwa's diplomatic and cultural ties with Southeast Asia.",
+          si: "දළදා මළුවේ පිහිටි සුවිශේෂී සත්මහල් හතරැස් පිරමීඩාකාර ස්තූපය ගිනිකොනදිග ආසියානු සංස්කෘතික සබඳතා සිහිගන්වයි."
+        },
+        src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Polonnaruwa_0282.jpg/1280px-Polonnaruwa_0282.jpg",
+        credit: "Photo: Michael Gunther · CC BY-SA 4.0 (Wikimedia Commons)"
+      },
+      {
+        id: "shiva-devalaya",
+        title: { en: "Shiva Devalaya", si: "ශිව දේවාලය" },
+        desc: {
+          en: "Built entirely of finely dressed stone in the Chola architectural style during eleventh-century rule, Shiva Devale No. 2 is Polonnaruwa's oldest standing shrine.",
+          si: "11 වන සියවසේ චෝළ පාලන සමයේ සම්පූර්ණයෙන්ම කළුගලින් ඉදිකළ ශිව දේවාල අංක 2 පොළොන්නරුවේ පැරණිතම නොනැසී පවතින ගොඩනැගිල්ලයි."
+        },
+        src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Polonnaruwa_0305.jpg/1280px-Polonnaruwa_0305.jpg",
+        credit: "Photo: Michael Gunther · CC BY-SA 4.0 (Wikimedia Commons)"
+      },
+      {
+        id: "thuparama",
+        title: { en: "Thuparama", si: "ථූපාරාම පිළිමගෙය" },
+        desc: {
+          en: "One of the finest surviving vaulted brick gedige image houses of Polonnaruwa, preserving its original corbelled brick roof and richly stuccoed exterior.",
+          si: "සම්පූර්ණ ගඩොල් ආරුක්කු වහලය තවමත් නොනැසී පවතින පොළොන්නරුවේ පැරණිම ගෙඩිගේ සම්ප්‍රදායේ බුදු මැදුරයි."
+        },
+        src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Polonnaruwa_0292.jpg/1280px-Polonnaruwa_0292.jpg",
+        credit: "Photo: Michael Gunther · CC BY-SA 4.0 (Wikimedia Commons)"
+      },
+      {
+        id: "pabalu-vehera",
+        title: { en: "Pabalu Vehera", si: "පබළු වෙහෙර" },
+        desc: {
+          en: "Attributed to Queen Rupavati, consort of King Parakramabahu I, this distinctive brick stupa yields glass beads ('pabalu') in its surrounding grounds.",
+          si: "පළමුවන පරාක්‍රමබාහු රජුගේ රූපවතී බිසව විසින් කරවන ලදැයි සැලකෙන මෙම දාගැබ අවට කුඩා වීදුරු පබළු හමුවීම නිසා පබළු වෙහෙර නම් විය."
+        },
+        src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Polonnaruwa_heritage_site.jpg/1280px-Polonnaruwa_heritage_site.jpg",
+        credit: "Photo: Wikimedia Commons Contributor · CC BY-SA 4.0"
+      },
+      {
+        id: "polonnaruwa-museum",
+        title: { en: "Polonnaruwa Museum & Epigraphy", si: "පොළොන්නරුව කෞතුකාගාරය සහ ශිලා ලේඛන" },
+        desc: {
+          en: "Preserving Chola bronzes, royal inscriptions, architectural models, and nearby monumental records like the 25-ton Gal Potha stone book.",
+          si: "චෝළ ලෝකඩ ප්‍රතිමා, රාජකීය ශිලා ලේඛන, නගර ආකෘති සහ ටොන් 25ක් බර ගල්පොත සෙල්ලිපිය ඇතුළු පුරාවස්තු සංරක්ෂණය කෙරෙන කලාපයයි."
+        },
+        src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/20160124_Sri_Lanka_3755_Polonnaruwa_sRGB_%2825470138790%29.jpg/1280px-20160124_Sri_Lanka_3755_Polonnaruwa_sRGB_%2825470138790%29.jpg",
+        credit: "Photo: Dan Lundberg · CC BY-SA 2.0 (Wikimedia Commons)"
+      },
+      {
+        id: "parakramabahu-statue",
+        title: { en: "King Parakramabahu Statue", si: "මහා පරාක්‍රමබාහු රජුගේ ප්‍රතිමාව" },
+        desc: {
+          en: "A dignified 3.5-metre granite figure near Potgul Vehera holding an ola-leaf palm manuscript, widely revered as a royal portrait of King Parakramabahu I or Sage Pulathisi.",
+          si: "පොත්ගුල් වෙහෙර අසල පුස්කොළ පොතක් දරා සිටින මීටර් 3.5ක් උස ගෞරවාන්විත කළුගල් ප්‍රතිමාව මහා පරාක්‍රමබාහු රජතුමා හෝ පුලතිසි සෘෂිවරයා ලෙස සැලකේ."
+        },
+        src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Polonnaruwa_0253.jpg/1280px-Polonnaruwa_0253.jpg",
+        credit: "Photo: Michael Gunther · CC BY-SA 4.0 (Wikimedia Commons)"
+      },
+      {
+        id: "demala-maha-seya",
+        title: { en: "Demala Maha Seya", si: "දෙමළ මහා සෑය" },
+        desc: {
+          en: "Conceived by King Parakramabahu I as the grandest stupa of the kingdom, left unfinished as a monumental forested brick mound towering north of the ancient city.",
+          si: "පළමුවන පරාක්‍රමබාහු රජු ලොව විශාලතම දාගැබ ලෙස ඉදිකිරීමට ආරම්භ කළ නමුත් අසම්පූර්ණව පවතින යෝධ ගඩොල් ස්තූප ගොඩැල්ලයි."
+        },
+        src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Stupa_in_Polonnaruwa.jpg/1280px-Stupa_in_Polonnaruwa.jpg",
+        credit: "Photo: Wikimedia Commons Contributor · CC BY-SA"
+      },
+      {
+        id: "audience-hall",
+        title: { en: "Ancient Audience Hall", si: "රාජ සභා මණ්ඩපය" },
+        desc: {
+          en: "Raised stone royal council pavilion featuring sculpted elephant friezes along the lower terrace, Makara balustrades, and a moonstone leading to the king's throne.",
+          si: "අලි ඇතුන් කැටයම් කළ පාදම, මකර තොරණ සහ සඳකඩපහණින් යුත් මහා පරාක්‍රමබාහු රජතුමාගේ රාජ්‍ය මන්ත්‍රණ සභා මණ්ඩපයයි."
+        },
+        src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Audience-Hall-Polonnaruwa%28js%29.jpg/1280px-Audience-Hall-Polonnaruwa%28js%29.jpg",
+        credit: "Photo: Jerzy Strzelecki · CC BY 3.0 (Wikimedia Commons)"
+      },
+      {
+        id: "ancient-city",
+        title: { en: "Polonnaruwa Ancient City", si: "පොළොන්නරුව පුරාණ නගරය" },
+        desc: {
+          en: "Sweeping vista of the planned twelfth-century capital where landscaped monastic parks, stupas, and citadels blend into tranquil tropical woodland.",
+          si: "ආරාම උද්‍යාන, දාගැබ් සහ රාජකීය බලකොටු සමඟ සුසංයෝගීව සැලසුම් කළ 12 වන සියවසේ පොළොන්නරුව පුරාණ අගනුවර දසුනයි."
+        },
+        src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Polonnaruwa_01.jpg/1280px-Polonnaruwa_01.jpg",
+        credit: "Photo: Bernard Gagnon · CC BY-SA 3.0 (Wikimedia Commons)"
+      },
+      {
+        id: "deepa-uyana",
+        title: { en: "Deepa Uyana", si: "දීප උයන" },
+        desc: {
+          en: "Royal Island Pleasure Garden projecting into Parakrama Samudra, housing King Nissanka Malla's Council Chamber, bathing pavilions, and cool lakefront terraces.",
+          si: "පරාක්‍රම සමුද්‍රය දෙසට නෙරා ඇති රාජකීය උද්‍යානය වන මෙහි නිශ්ශංකමල්ල රජුගේ රාජ සභාව සහ රාජකීය ස්නාන මණ්ඩප පිහිටා ඇත."
+        },
+        src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Island_Park_Group_Royal_Baths_Polonnaruwa_Sri_Lanka_%2848157342806%29.jpg/1280px-Island_Park_Group_Royal_Baths_Polonnaruwa_Sri_Lanka_%2848157342806%29.jpg",
+        credit: "Photo: amanderson2 · CC BY 2.0 (Wikimedia Commons)"
+      }
+    ];
+
+    const ATTRACTIONS_DATA = [
+      {
+        id: "gal-vihara",
+        galleryIndex: 0,
+        title: { en: "Gal Vihara (Uttararama)", si: "ගල් විහාරය (උත්තරාරාමය)" },
+        location: { en: "Northern Sacred Zone, Polonnaruwa", si: "උතුරු පූජා කලාපය, පොළොන්නරුව" },
+        significance: { en: "Masterpiece of 12th-century Sinhalese granite sculpture", si: "12 වන සියවසේ කළුගල් මූර්ති කලාවේ අග්‍රගණ්‍ය නිර්මාණය" },
+        shortDesc: {
+          en: "Four colossal Buddha statues carved directly into a single living granite rock face under King Parakramabahu I.",
+          si: "පළමුවන පරාක්‍රමබාහු රජු විසින් තනි කළුගල් පර්වතයක නෙළන ලද විශිෂ්ට බුද්ධ ප්‍රතිමා හතර."
+        },
+        fullDesc: {
+          en: "Originally named Uttararama, Gal Vihara represents the zenith of Sri Lankan rock-cut sculpture. Moving from left to right along the 51-metre gneiss outcrop, pilgrims encounter a serene seated Buddha in dhyana mudra, a smaller seated figure flanked by Brahma and Indra inside the carved Vidyadhara Guha cavern, a 7-metre standing Buddha with crossed arms expressing profound compassion, and the monumental 14-metre Parinirvana reclining Buddha.",
+          si: "මුලින් 'උත්තරාරාමය' ලෙස හැඳින්වූ ගල් විහාරය ශ්‍රී ලංකාවේ ශෛලමය මූර්ති කලාවේ උච්චතම අවස්ථාවයි. වමේ සිට දකුණට ධ්‍යාන මුද්‍රා හිඳි පිළිමය, විද්‍යාධර ගුහාවේ වැඩසිටින පිළිමය, පපුව මත දෑත් බැඳගත් මීටර් 7ක් උස හිටි පිළිමය සහ මීටර් 14ක් දිග පරිනිර්වාණ සැතපෙන පිළිමය මෙහි දැකගත හැකිය."
+        },
+        lat: 7.9658, lng: 81.0052
+      },
+      {
+        id: "vatadage",
+        galleryIndex: 1,
+        title: { en: "Polonnaruwa Vatadage", si: "පොළොන්නරුව වටදාගෙය" },
+        location: { en: "Dalada Maluva (Sacred Quadrangle)", si: "දළදා මළුව, පොළොන්නරුව" },
+        significance: { en: "Iconic circular relic house for the Sacred Tooth Relic", si: "ශ්‍රී දන්ත ධාතූන් වහන්සේ වැඩසිටි වෘත්තාකාර ධාතු මන්දිරය" },
+        shortDesc: {
+          en: "Double-terraced circular sanctuary adorned with intricately carved stone screens, guardstones, and four cardinal Buddha statues.",
+          si: "සිව් දිශාවට මුහුණලා වැඩසිටින බුද්ධ ප්‍රතිමා, අගනා මුරගල් සහ කැටයම් ගල් වැටකින් යුත් ධාතු මන්දිරය."
+        },
+        fullDesc: {
+          en: "Standing at the heart of the Dalada Maluva terrace, the Vatadage was built to shelter a central stupa once venerated with the Sacred Tooth Relic. Expanded and embellished by King Nissanka Malla, its upper terrace preserves four meditative granite Buddhas facing the cardinal staircases, guarded by Nagaraja dvarapalas and semicircular moonstones.",
+          si: "දළදා මළුවේ මධ්‍යයේ පිහිටි වටදාගෙය ශ්‍රී දළදා වහන්සේ ආරක්ෂා කිරීමට තැනූ චෛත්‍යඝරයකි. නිශ්ශංකමල්ල රජතුමා විසින් අලංකාර කළ මෙහි ඉහළ මළුවේ සිව් දිශාවට මුහුණලා පිහිටි හිඳි බුද්ධ ප්‍රතිමා හතර, නාගරාජ මුරගල් සහ සඳකඩපහණ විශිෂ්ටය."
+        },
+        lat: 7.9472, lng: 81.0031
+      },
+      {
+        id: "royal-palace",
+        galleryIndex: 2,
+        title: { en: "Royal Palace of Parakramabahu", si: "පරාක්‍රමබාහු රජ මාලිගය" },
+        location: { en: "Royal Citadel Precinct", si: "ඇතුළු නුවර රාජකීය බලකොටුව" },
+        significance: { en: "Heart of 12th-century Sri Lankan royal administration", si: "12 වන සියවසේ ශ්‍රී ලංකාවේ රාජ්‍ය පාලන මධ්‍යස්ථානය" },
+        shortDesc: {
+          en: "Towering brick walls of the Vaijayanta Pasada with surviving floor-beam sockets of its upper wooden stories.",
+          si: "මහල් හතකින් යුක්තව තිබූ බව සැලකෙන වෛජයන්ත ප්‍රාසාදයේ දැවැන්ත ගඩොල් බිත්ති නටබුන්."
+        },
+        fullDesc: {
+          en: "Within the fortified Inner City stood King Parakramabahu I's grand residence, the Vaijayanta Pasada. Brick walls over three metres thick still rise three stories high, displaying rows of recessed beam holes where massive timber joists supported upper levels, alongside an inner courtyard, royal baths, and the adjacent Audience Hall.",
+          si: "ඇතුළු නුවර පිහිටි පළමුවන පරාක්‍රමබාහු රජුගේ වෛජයන්ත ප්‍රාසාදය මහල් හතකින් යුක්ත වූ බව චූලවංශයේ සඳහන් වේ. අදටත් මහල් තුනක් පමණ උසට ඉතිරිව ඇති ඝන ගඩොල් බිත්තිවල උඩුමහල් දැව බාල්ක සවි කළ සිදුරු පැහැදිලිව දිස්වේ."
+        },
+        lat: 7.9403, lng: 81.0007
+      },
+      {
+        id: "rankoth-vehera",
+        galleryIndex: 3,
+        title: { en: "Rankoth Vehera", si: "රන්කොත් වෙහෙර" },
+        location: { en: "Central Monastic Boulevard", si: "මධ්‍යම ආරාම මාවත, පොළොන්නරුව" },
+        significance: { en: "Largest stupa in Polonnaruwa (55 metres high)", si: "පොළොන්නරුවේ විශාලතම ස්තූපය (උස මීටර් 55)" },
+        shortDesc: {
+          en: "Monolithic brick stupa built by King Nissanka Malla, surrounded by vahalkada frontispieces and stone inscriptions.",
+          si: "නිශ්ශංකමල්ල රජතුමා විසින් අනුරාධපුර සම්ප්‍රදායට අනුව ඉදිකළ වාහල්කඩ සහිත දැවැන්ත දාගැබ."
+        },
+        fullDesc: {
+          en: "Originally named Ruwanweli Maha Seya in Polonnaruwa, Rankoth Vehera reflects King Nissanka Malla's conscious revival of Anuradhapura's monumental stupa tradition. Rising 55 metres with a base circumference exceeding 168 metres, the stupa is surrounded by a wide paved terrace with four cardinal vahalkada altars and stone seating where the king observed construction.",
+          si: "නිශ්ශංකමල්ල රජතුමා අනුරාධපුර රුවන්වැලි මහා සෑයේ ආභාසයෙන් ඉදිකළ රන්කොත් වෙහෙර මීටර් 55ක් උසය. සිව් දිශාවේ වාහල්කඩ සහ ශිලා ලේඛන කිහිපයක් මෙම පුදබිමේ පිහිටා ඇත."
+        },
+        lat: 7.9539, lng: 81.0033
+      },
+      {
+        id: "kiri-vehera",
+        galleryIndex: 4,
+        title: { en: "Kiri Vehera", si: "කිරි වෙහෙර" },
+        location: { en: "Alahana Pirivena Complex", si: "ආලාහන පිරිවෙන් සංකීර්ණය" },
+        significance: { en: "Best-preserved ancient stupa retaining original lime plaster", si: "මුල් සුදු හුණු බදාමය නොනැසී පවතින හොඳම දාගැබ" },
+        shortDesc: {
+          en: "Built under King Parakramabahu I's patronage, its milk-white stuccoed dome stands beside Lankatilaka Vihara.",
+          si: "පළමුවන පරාක්‍රමබාහු රජුගේ අනුග්‍රහයෙන් ඉදිවූ, සුදු පැහැති බදාම තට්ටු සහිත ශාන්ත දාගැබ."
+        },
+        fullDesc: {
+          en: "Historically known as Rupavati Stupa in honour of Queen Subhadra or Queen Rupavati, Kiri Vehera rises gracefully beside Lankatilaka inside the Alahana Pirivena monastic university. Its enduring white lime plaster coating earned it the name 'Milk Stupa' among later generations.",
+          si: "රූපවතී ස්තූපය ලෙසද හැඳින්වෙන කිරි වෙහෙර ආලාහන පිරිවෙන් භූමියේ ලංකාතිලක විහාරයට උතුරින් පිහිටා ඇත. පැරණි සුදු හුණු බදාම තට්ටුව ඉතා හොඳින් ආරක්ෂා වී තිබීම මෙහි සුවිශේෂීත්වයයි."
+        },
+        lat: 7.9598, lng: 81.0037
+      },
+      {
+        id: "lankatilaka",
+        galleryIndex: 5,
+        title: { en: "Lankatilaka Vihara", si: "ලංකාතිලක පිළිමගෙය" },
+        location: { en: "Alahana Pirivena Terrace", si: "ආලාහන පිරිවෙන, පොළොන්නරුව" },
+        significance: { en: "Colossal Polonnaruwa brick gedige image house", si: "පොළොන්නරු යුගයේ විශාලතම ගඩොල් ගෙඩිගේ විහාරය" },
+        shortDesc: {
+          en: "Soaring twin brick piers frame a 14-metre standing Buddha statue inside Polonnaruwa's largest monastic university.",
+          si: "අඩි 55ක් උස ගඩොල් බිත්ති අතර වැඩසිටින යෝධ හිටි බුද්ධ ප්‍රතිමාවෙන් යුත් මහා පිළිමගෙය."
+        },
+        fullDesc: {
+          en: "Constructed by King Parakramabahu I and later restored by Vijayabahu IV, Lankatilaka was once crowned by a vaulted brick roof. Its exterior walls carry richly modelled stucco reliefs of miniature shrines, guardians, and architectural motifs that illuminate medieval Sinhalese temple aesthetics.",
+          si: "පළමුවන පරාක්‍රමබාහු රජු විසින් කරවා පසුව සිව්වන විජයබාහු රජු විසින් ප්‍රතිසංස්කරණය කළ මෙම විහාරයේ පිටත බිත්තිවල විමාන සහ දේව රූප බදාමයෙන් අලංකාර කර ඇත."
+        },
+        lat: 7.9585, lng: 81.0037
+      },
+      {
+        id: "tivanka",
+        galleryIndex: 6,
+        title: { en: "Tivanka Pilimage", si: "තිවංක පිළිමගෙය" },
+        location: { en: "Northern Monastic Zone", si: "උතුරු ආරාම කලාපය, පොළොන්නරුව" },
+        significance: { en: "Home to the finest surviving Polonnaruwa frescoes", si: "පොළොන්නරු යුගයේ සුප්‍රසිද්ධ බිතුසිතුවම් සහිත විහාරය" },
+        shortDesc: {
+          en: "Vaulted brick shrine famed for its graceful tribhanga Buddha sculpture and classical Jataka wall paintings.",
+          si: "ත්‍රිභංග ඉරියව්වෙන් යුත් බුද්ධ ප්‍රතිමාව සහ ජාතක කතා සිතුවම් ඇති උතුරු කලාපයේ විහාරය."
+        },
+        fullDesc: {
+          en: "Set at the northern reaches of the Jetavana monastic complex built by Parakramabahu I, Tivanka Image House is named for its brick-and-stucco Buddha standing in the elegant 'thrice-bent' (tivanka) posture. Its interior walls preserve narrative frescoes depicting Jataka tales and celestial scenes.",
+          si: "ජේතවනාරාම සංකීර්ණයේ උතුරු කෙළවරේ පිහිටි තිවංක පිළිමගෙයි ඇතුළත බිත්තිවල වෙස්සන්තර, සස, ආසංක ආදී ජාතක කතා සිතුවම් අදටත් දැකගත හැකිය."
+        },
+        lat: 7.9770, lng: 81.0061
+      },
+      {
+        id: "parakrama-samudra",
+        galleryIndex: 7,
+        title: { en: "Parakrama Samudra", si: "පරාක්‍රම සමුද්‍රය" },
+        location: { en: "Western Edge of Ancient Polonnaruwa", si: "පොළොන්නරුව බටහිර මායිම" },
+        significance: { en: "Monumental 12th-century hydraulic engineering marvel", si: "12 වන සියවසේ ලෝක පූජිත වාරි ඉංජිනේරු විශ්මය" },
+        shortDesc: {
+          en: "Five-tank interconnected reservoir spanning over 2,200 hectares, feeding paddy lands for eight centuries.",
+          si: "පැරණි වැව් පහක් එක්කොට තැනූ හෙක්ටයාර 2,200කට අධික විශාලත්වයෙන් යුත් මහා ජලාශය."
+        },
+        fullDesc: {
+          en: "Engineered by uniting Topa Wewa, Eramudu Wewa, Dumbutulu Wewa, Kalahagala Wewa, and Bhu Wewa, the 'Sea of Parakrama' demonstrates mastery of sluice valves (bisokotuwa), spillways, and feeder canals diverted from the Amban Ganga.",
+          si: "තෝපා වැව, දුඹුටුළු වැව, එරමුදු වැව, කලහගල වැව සහ භූ වැව යන වැව් පහ එක්කර තැනූ පරාක්‍රම සමුද්‍රය බිසෝකොටු සහ අඹන් ගඟෙන් ජලය හැරවූ ඇළ මාර්ග පද්ධතියකින් සමන්විතය."
+        },
+        lat: 7.9325, lng: 80.9858
+      },
+      {
+        id: "nissanka-latha",
+        galleryIndex: 8,
+        title: { en: "Nissanka Latha Mandapaya", si: "නිශ්ශංක ලතා මණ්ඩපය" },
+        location: { en: "Dalada Maluva (Sacred Quadrangle)", si: "දළදා මළුව, පොළොන්නරුව" },
+        significance: { en: "Unique curved lotus-stem granite columns in Sri Lankan architecture", si: "ශ්‍රී ලංකා ගෘහ නිර්මාණයේ අද්විතීය නැමුණු නෙළුම් කුළුණු" },
+        shortDesc: {
+          en: "Open stone pavilion encircled by a Buddhist railing where King Nissanka Malla listened to sacred chanting.",
+          si: "ගල් වැටකින් වටවූ, නෙළුම් දඬු හැඩැති කුළුණු අටකින් සමන්විත පිරිත් මණ්ඩපය."
+        },
+        fullDesc: {
+          en: "Erected by King Nissanka Malla in the late twelfth century, this delicate pavilion stands within a carved stone railing (vedika). Eight curved monolithic granite columns rise like swaying lotus stalks towards budding capitals around a central miniature stupa.",
+          si: "12 වන සියවසේ අගභාගයේ නිශ්ශංකමල්ල රජතුමා විසින් තනවන ලද මෙම මණ්ඩපය වටා කළුගල් ගරාදි වැටක් ඇති අතර මධ්‍යයේ කුඩා චෛත්‍යයක් පිහිටා ඇත."
+        },
+        lat: 7.9469, lng: 81.0024
+      },
+      {
+        id: "nelum-pokuna",
+        galleryIndex: 9,
+        title: { en: "Nelum Pokuna (Lotus Pond)", si: "නෙළුම් පොකුණ" },
+        location: { en: "Between Alahana Pirivena & Tivanka", si: "ආලාහන පිරිවෙන සහ තිවංක අතර" },
+        significance: { en: "Eight-petalled sculpted granite bathing pool", si: "පෙති අටේ නෙළුම් මලක හැඩයට නෙළූ කළුගල් පොකුණ" },
+        shortDesc: {
+          en: "Five stepped concentric rings of granite lotus petals descending gracefully into a quiet monastic bathing basin.",
+          si: "පහළට බැස යන කළුගල් පෙති වළලු පහකින් යුත් සුන්දර ශෛලමය ස්නාන පොකුණ."
+        },
+        fullDesc: {
+          en: "Created for the Jetavana monastic community under King Parakramabahu I, Nelum Pokuna exemplifies how utilitarian hydraulic engineering in Polonnaruwa was elevated into sculptural poetry.",
+          si: "ජේතවනාරාම භික්ෂූන් වහන්සේලාගේ පරිහරණය සඳහා ඉදිවූ නෙළුම් පොකුණ පුරාණ ශ්‍රී ලාංකේය ජල කළමනාකරණය හා කලාත්මක මූර්ති ශිල්පය එක්තැන් වූ අවස්ථාවකි."
+        },
+        lat: 7.9718, lng: 81.0059
+      },
+      {
+        id: "sathmahal-prasada",
+        galleryIndex: 10,
+        title: { en: "Sathmahal Prasada", si: "සත්මහල් ප්‍රාසාදය" },
+        location: { en: "Northeast Corner of Dalada Maluva", si: "දළදා මළුවේ ඊසානදිග කොන" },
+        significance: { en: "Seven-tiered stepped pyramid stupa of rare Southeast Asian form", si: "ගිනිකොනදිග ආසියානු ආභාසය පෙන්වන සත්මහල් පිරමීඩාකාර ස්තූපය" },
+        shortDesc: {
+          en: "Solid stepped brick pyramid rising in seven diminishing stories with stuccoed niches on every face.",
+          si: "සෑම පැත්තකම අර්ධ උන්නත ප්‍රතිමා කුටි සහිතව මහල් හතකට ඉදිකළ ගඩොල් ප්‍රාසාදය."
+        },
+        fullDesc: {
+          en: "Unlike hemispherical Sri Lankan stupas, Sathmahal Prasada rises as a seven-storied square brick pyramid echoing Wat Kukut in Lamphun and Southeast Asian Buddhist towers—evidence of Polonnaruwa's active maritime and monastic diplomacy.",
+          si: "සාම්ප්‍රදායික අර්ධගෝලාකාර දාගැබ්වලට වඩා වෙනස්ව තායිලන්තයේ සහ කාම්බෝජයේ ආකෘතීන්ට සමාන මහල් හතකින් යුත් මෙම ගොඩනැගිල්ල පොළොන්නරුවේ විදේශ සබඳතා සනාථ කරයි."
+        },
+        lat: 7.9478, lng: 81.0038
+      },
+      {
+        id: "shiva-devalaya",
+        galleryIndex: 11,
+        title: { en: "Shiva Devalaya (No. 1 & No. 2)", si: "ශිව දේවාලය (අංක 1 සහ අංක 2)" },
+        location: { en: "Near Dalada Maluva & Northern Citadel", si: "දළදා මළුව අසල සහ උතුරු නගරය" },
+        significance: { en: "Oldest intact stone shrines showcasing Chola Dravidian architecture", si: "චෝළ ද්‍රවිඩ ගෘහ නිර්මාණ ශිල්පය පෙන්වන පැරණිතම ශෛලමය දේවාල" },
+        shortDesc: {
+          en: "Finely jointed granite Hindu temples from which Polonnaruwa's celebrated Chola bronze deities were excavated.",
+          si: "පොළොන්නරුවේ සුප්‍රසිද්ධ චෝළ ලෝකඩ ප්‍රතිමා හමුවූ කළුගලින් නිමැවූ හින්දු දේවාල."
+        },
+        fullDesc: {
+          en: "Constructed during the 11th-century Chola occupation (Jananathapuram), Shiva Devale No. 2 is Polonnaruwa's oldest surviving monument, built entirely of interlocking dressed stone blocks without mortar, while Shiva Devale No. 1 reflects later Pandyan architectural influence.",
+          si: "ජනනාථපුරම් ලෙස හැඳින්වූ චෝළ පාලන සමයේ ඉදිවූ ශිව දේවාල අංක 2 බදාම රහිතව කළුගල් කුට්ටි එකිනෙක පුරුද්දා තැනූ පෞරාණික නිර්මාණයකි."
+        },
+        lat: 7.9488, lng: 81.0039
+      }
+    ];
+
+    const TIMELINE_DATA = [
+      {
+        year: "4th–10th Century CE",
+        title: { en: "Ancient Settlement & Strategic Frontier", si: "පුරාණ ජනාවාස සහ උපායමාර්ගික මුරපොළ" },
+        summary: {
+          en: "Known in ancient Pali chronicles as Pulatthinagara (Pulathisipura), Polonnaruwa guarded key crossings of the Mahaweli River and sheltered Anuradhapura kings during political crises.",
+          si: "පුලත්ථිනගර හෙවත් පුලතිසිපුර ලෙස හැඳින්වූ පොළොන්නරුව මහවැලි ගඟේ තොටුපළවල් රැකගත් වැදගත් කඳවුරක් විය."
+        },
+        details: {
+          en: "Early reservoirs such as Topa Wewa were constructed during the late Anuradhapura period (traditionally linked to King Upatissa I and King Aggabodhi IV), turning the fertile floodplain into a vital military and agricultural garrison.",
+          si: "අනුරාධපුර යුගයේ අගභාගයේදී තෝපා වැව වැනි පැරණි වැව් ඉදිවීමත් සමඟ රජරට ආරක්ෂක හා කෘෂිකාර්මික මධ්‍යස්ථානයක් ලෙස පොළොන්නරුව වැදගත් විය."
+        },
+        img: "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Polonnaruwa_01.jpg/1280px-Polonnaruwa_01.jpg"
+      },
+      {
+        year: "993 – 1070 CE",
+        title: { en: "The Chola Period (Jananathapuram)", si: "චෝළ පාලන සමය (ජනනාථපුරම්)" },
+        summary: {
+          en: "Following the Chola conquest of Rajarata under Rajaraja I and Rajendra I, Polonnaruwa became the imperial provincial capital renamed Jananathapuram.",
+          si: "පළමුවන රාජරාජ සහ රාජේන්ද්‍ර චෝළ ආක්‍රමණවලින් පසු රජරට අගනුවර අනුරාධපුරයේ සිට පොළොන්නරුවට (ජනනාථපුරම්) මාරු විය."
+        },
+        details: {
+          en: "The Cholas selected Polonnaruwa for its defensive position guarding Ruhuna and its proximity to the eastern port of Trincomalee, erecting stone Hindu temples such as Shiva Devale No. 2.",
+          si: "රුහුණු ආක්‍රමණ පාලනයට සහ නැගෙනහිර වරායන්ට සමීප වීම නිසා චෝළයන් පොළොන්නරුව තෝරාගත් අතර ශිව දේවාල අංක 2 වැනි කළුගල් දේවාල ඉදිකළහ."
+        },
+        img: "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Polonnaruwa_0305.jpg/1280px-Polonnaruwa_0305.jpg"
+      },
+      {
+        year: "1070 CE",
+        title: { en: "King Vijayabahu I & Reunification", si: "පළමුවන විජයබාහු රජු සහ ශ්‍රී ලංකාව එක්සේසත් කිරීම" },
+        summary: {
+          en: "Leading a disciplined multi-front campaign from Ruhuna, King Vijayabahu I liberated Polonnaruwa in 1070 CE, ended 77 years of Chola rule, and restored Sinhalese sovereignty.",
+          si: "රුහුණේ සිට සංවිධානාත්මක සටන් මෙහෙයවූ පළමුවන විජයබාහු රජතුමා ක්‍රි.ව. 1070 දී චෝළ බලය පරාජය කොට ලංකාව එක්සේසත් කළේය."
+        },
+        details: {
+          en: "Rebuilding the Atadage Tooth Relic temple, inviting Burmese monks to re-establish higher Buddhist ordination (Upasampada), and maintaining Polonnaruwa as the royal seat, Vijayabahu laid the foundation for the medieval renaissance.",
+          si: "අටදාගෙය ඉදිකර දළදා වහන්සේ තැන්පත් කිරීමත්, බුරුමයෙන් භික්ෂූන් වහන්සේලා වැඩමවා උපසම්පදාව පිහිටුවීමත් මෙතුමාගේ ශ්‍රේෂ්ඨ සේවාවන්ය."
+        },
+        img: "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Atadage_Polonnaruwa.jpg/1280px-Atadage_Polonnaruwa.jpg"
+      },
+      {
+        year: "1153 – 1186 CE",
+        title: { en: "Parakramabahu I & The Golden Age", si: "මහා පරාක්‍රමබාහු රජු සහ ස්වර්ණමය යුගය" },
+        summary: {
+          en: "The zenith of Polonnaruwa: unified Sangha, monumental architecture including Gal Vihara, Royal Palace, Lankatilaka, Alahana Pirivena, and the vast Parakrama Samudra.",
+          si: "ශාසන සංශෝධනය, ගල් විහාරය, වෛජයන්ත ප්‍රාසාදය, ලංකාතිලකය සහ පරාක්‍රම සමුද්‍රය බිහිවූ පොළොන්නරුවේ ස්වර්ණමය යුගයයි."
+        },
+        details: {
+          en: "Sri Lanka attained agricultural abundance, expanded maritime trade across the Indian Ocean, and achieved unprecedented synthesis in hydraulic science, Pali literature, and granite sculpture.",
+          si: "සහලින් ස්වයංපෝෂිත වූ දිවයින විදේශ වෙළෙඳාමෙන්, වාරි තාක්ෂණයෙන් සහ බෞද්ධ සාහිත්‍යයෙන් ආසියාවේ ප්‍රමුඛ රාජ්‍යයක් බවට පත්විය."
+        },
+        img: "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Polonnaruwa_0355.jpg/1280px-Polonnaruwa_0355.jpg"
+      },
+      {
+        year: "1187 – 1196 CE",
+        title: { en: "King Nissanka Malla's Architectural Patronage", si: "නිශ්ශංකමල්ල රජුගේ විශිෂ්ට නිර්මාණ යුගය" },
+        summary: {
+          en: "A prolific builder and epigraphist who created Rankoth Vehera, Hatadage, Nissanka Latha Mandapaya, the Vatadage enhancements, and the 25-ton Gal Potha inscription.",
+          si: "රන්කොත් වෙහෙර, හැටදාගෙය, නිශ්ශංක ලතා මණ්ඩපය, වටදාගෙයි අලංකරණ සහ ගල්පොත සෙල්ලිපිය කළ විශිෂ්ට නිර්මාණකරුවාය."
+        },
+        details: {
+          en: "Born in Kalinga, Nissanka Malla sought legitimacy through visible public works, tax relief, and prolific stone inscriptions recording his governance across the island.",
+          si: "කාලිංග වංශික රජෙකු වුවද, බදු බර අඩු කරමින් හා රට පුරා ශිලා ලේඛන පිහිටුවමින් ජනතා ප්‍රසාදය දිනාගැනීමට එතුමා කටයුතු කළේය."
+        },
+        img: "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Polonnaruwa_0272.jpg/1280px-Polonnaruwa_0272.jpg"
+      },
+      {
+        year: "1196 – 1235 CE",
+        title: { en: "Dynastic Instability & Decline of the Capital", si: "රාජවංශ අරගල සහ අගනුවර පිරිහීම" },
+        summary: {
+          en: "Succession crises, brief reigns including Queen Leelavati and Sahasa Malla, and the devastating 1215 invasion of Kalinga Magha weakened the hydraulic network and drove the court southward.",
+          si: "රාජ්‍යත්වය සඳහා ඇතිවූ අභ්‍යන්තර ගැටුම් සහ ක්‍රි.ව. 1215 කාලිංග මාඝ ආක්‍රමණය හේතුවෙන් වාරි පද්ධතිය බිඳවැටී රාජධානිය දකුණට සංක්‍රමණය විය."
+        },
+        details: {
+          en: "Although King Parakramabahu II and Vijayabahu IV of Dambadeniya temporarily restored Polonnaruwa's shrines in the mid-13th century, malaria and shifting political power eventually left the city veiled by forest.",
+          si: "දඹදෙණියේ දෙවන පරාක්‍රමබාහු සහ සිව්වන විජයබාහු රජවරුන් නගරය තාවකාලිකව ප්‍රතිසංස්කරණය කළද, පසුව පොළොන්නරුව වනගත විය."
+        },
+        img: "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Polonnaruwa_0335.jpg/1280px-Polonnaruwa_0335.jpg"
+      },
+      {
+        year: "1982 CE",
+        title: { en: "UNESCO World Heritage Designation", si: "යුනෙස්කෝ ලෝක උරුමයක් ලෙස ප්‍රකාශයට පත්කිරීම" },
+        summary: {
+          en: "Inscribed on the UNESCO World Heritage List under Criteria (i), (iii), and (vi), safeguarding the Ancient City of Polonnaruwa through the Sri Lankan Cultural Triangle project.",
+          si: "1982 වසරේදී යුනෙස්කෝ ලෝක උරුම ලැයිස්තුවට ඇතුළත් කරමින් සංස්කෘතික ත්‍රිකෝණ ව්‍යාපෘතිය යටතේ සංරක්ෂණය අරඹන ලදී."
+        },
+        details: {
+          en: "Systematic conservation by the Department of Archaeology and the Central Cultural Fund uncovered and stabilized the royal citadel, monastic complexes, and ancient hydraulic works for humanity.",
+          si: "පුරාවිද්‍යා දෙපාර්තමේන්තුව සහ මධ්‍යම සංස්කෘතික අරමුදල එක්ව සිදුකළ කැණීම් හා සංරක්ෂණ කටයුතු මගින් පොළොන්නරුව ලෝක උරුමයක් ලෙස සුරැකුණි."
+        },
+        img: "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/20160124_Sri_Lanka_3769_Polonnaruwa_sRGB_%2825144212713%29.jpg/1280px-20160124_Sri_Lanka_3769_Polonnaruwa_sRGB_%2825144212713%29.jpg"
+      }
+    ];
+
+    const KINGS_DATA = [
+      {
+        name: { en: "King Vijayabahu I", si: "පළමුවන විජයබාහු රජතුමා" },
+        reign: "1055 – 1110 CE",
+        importance: {
+          en: "Liberator of Sri Lanka & Founder of the Polonnaruwa Dynasty",
+          si: "ශ්‍රී ලංකාව එක්සේසත් කළ පොළොන්නරු රාජධානියේ නිර්මාතෘ"
+        },
+        achievements: {
+          en: "Ended 77 years of Chola occupation in 1070 CE, re-established Buddhist higher ordination from Burma, repaired ancient tanks, and built the Atadage Temple of the Tooth.",
+          si: "ක්‍රි.ව. 1070 දී චෝළ පාලනය අවසන් කොට රට එක්සේසත් කිරීම, බුරුමයෙන් උපසම්පදාව ගෙන ඒම, වැව් අමුණු ප්‍රතිසංස්කරණය සහ අටදාගෙය ඉදිකිරීම."
+        },
+        monuments: { en: "Atadage, Velakkara Inscription, restored irrigation tanks", si: "අටදාගෙය, වෙලක්කාර සෙල්ලිපිය, වැව් ප්‍රතිසංස්කරණ" },
+        img: "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Atadage_Polonnaruwa.jpg/1280px-Atadage_Polonnaruwa.jpg",
+        imgLabel: { en: "Historical monument: Atadage Tooth Relic Shrine built by Vijayabahu I", si: "ඓතිහාසික ස්මාරකය: විජයබාහු රජු ඉදිකළ අටදාගෙය" }
+      },
+      {
+        name: { en: "King Parakramabahu I (The Great)", si: "මහා පරාක්‍රමබාහු රජතුමා" },
+        reign: "1153 – 1186 CE",
+        importance: {
+          en: "Architect of Polonnaruwa's Golden Age & Hydraulic Mastery",
+          si: "පොළොන්නරු ස්වර්ණමය යුගයේ සහ මහා වාරි ශිෂ්ටාචාරයේ නිර්මාතෘ"
+        },
+        achievements: {
+          en: "Unified the Sri Lankan Buddhist Sangha (1165 CE), constructed Parakrama Samudra, elevated agriculture and maritime trade, and transformed Polonnaruwa into a cosmopolitan capital.",
+          si: "ත්‍රිනිකාය සමගි කිරීම (1165), පරාක්‍රම සමුද්‍රය ඉදිකිරීම, මහා කෘෂි හා වෙළෙඳ සංවර්ධනය සහ පොළොන්නරුව විශ්ව නගරයක් කිරීම."
+        },
+        monuments: { en: "Gal Vihara, Royal Palace, Parakrama Samudra, Lankatilaka, Kiri Vehera, Tivanka", si: "ගල් විහාරය, රජ මාලිගය, පරාක්‍රම සමුද්‍රය, ලංකාතිලකය, කිරි වෙහෙර" },
+        img: "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Polonnaruwa_0253.jpg/1280px-Polonnaruwa_0253.jpg",
+        imgLabel: { en: "12th-century granite sculpture traditionally attributed to King Parakramabahu I", si: "පළමුවන පරාක්‍රමබාහු රජු ලෙස සැලකෙන 12 වන සියවසේ ශෛලමය ප්‍රතිමාව" }
+      },
+      {
+        name: { en: "King Nissanka Malla", si: "නිශ්ශංකමල්ල රජතුමා" },
+        reign: "1187 – 1196 CE",
+        importance: {
+          en: "Prolific Monument Builder & Master of Stone Epigraphy",
+          si: "ශ්‍රේෂ්ඨ ස්මාරක නිර්මාණකරු සහ ශිලා ලේඛන පාලකයා"
+        },
+        achievements: {
+          en: "Reduced tax burdens, maintained royal circuits across Sri Lanka, erected some of Polonnaruwa's finest stone monuments, and inscribed the monumental 25-ton Gal Potha.",
+          si: "බදු සහන ලබාදීම, දිවයින පුරා රාජකීය සංචාර සහ ටොන් 25ක් බර ගල්පොත ඇතුළු අගනා ශිලා ලේඛන පිහිටුවීම."
+        },
+        monuments: { en: "Rankoth Vehera, Hatadage, Nissanka Latha Mandapaya, Vatadage porch, Gal Potha", si: "රන්කොත් වෙහෙර, හැටදාගෙය, නිශ්ශංක ලතා මණ්ඩපය, ගල්පොත" },
+        img: "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/King_Nissanka_Malla.jpg/1280px-King_Nissanka_Malla.jpg",
+        imgLabel: { en: "Historical stone depiction of King Nissanka Malla in Polonnaruwa", si: "පොළොන්නරුවේ ඇති නිශ්ශංකමල්ල රජුගේ ශෛලමය මූර්තිය" }
+      },
+      {
+        name: { en: "King Vijayabahu II", si: "දෙවන විජයබාහු රජතුමා" },
+        reign: "1186 – 1187 CE",
+        importance: {
+          en: "Scholar-King, Poet & Diplomat",
+          si: "පඬිවර රජු, කවියා සහ රාජ්‍ය තාන්ත්‍රිකයා"
+        },
+        achievements: {
+          en: "Nephew and successor of Parakramabahu I; pardoned political prisoners, composed a diplomatic letter in Pali verse to Burma, and fostered peaceful Buddhist scholarship.",
+          si: "පළමුවන පරාක්‍රමබාහු රජුගේ බෑණනුවන් වූ අතර සිරකරුවන් නිදහස් කරමින් හා බුරුමයට පාලි ගාථා ලිපියක් යවමින් සාමකාමී පාලනයක් ගෙන ගියේය."
+        },
+        monuments: { en: "Maintained the royal precinct & monastic patronage of Polonnaruwa", si: "පොළොන්නරු රාජකීය මන්දිර හා ආරාම අනුග්‍රහය පවත්වාගෙන යාම" },
+        img: "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Audience-Hall-Polonnaruwa%28js%29.jpg/1280px-Audience-Hall-Polonnaruwa%28js%29.jpg",
+        imgLabel: { en: "Royal Audience Hall where Polonnaruwa monarchs held state court", si: "පොළොන්නරු රජවරුන් රාජ්‍ය සභා පැවැත්වූ රාජ සභා මණ්ඩපය" }
+      },
+      {
+        name: { en: "Queen Leelavati", si: "ලීලාවතී රැජින" },
+        reign: "1197–1200, 1209–1210, 1211–1212 CE",
+        importance: {
+          en: "Sovereign Queen & Patron of Sinhalese Literature",
+          si: "තුන් වරක් රාජ්‍යත්වය දැරූ ස්වාධීන රැජින සහ සාහිත්‍ය අනුග්‍රාහිකාව"
+        },
+        achievements: {
+          en: "Chief consort of Parakramabahu I who ruled Polonnaruwa in her own right three times during turbulent court politics, patronizing Sinhala and Pali scholarship.",
+          si: "පළමුවන පරාක්‍රමබාහු රජුගේ අගමෙහෙසිය වූ එතුමිය දේශපාලන අර්බුද මධ්‍යයේ තෙවරක් සිංහාසනාරූඪ වී සාහිත්‍යයට හා ශාසනයට අනුග්‍රහය දැක්වූවාය."
+        },
+        monuments: { en: "Alms halls, monastic endowments, & literary works of her reign", si: "දාන ශාලා, විහාර ගම්වර සහ එම යුගයේ සාහිත්‍ය නිර්මාණ" },
+        img: "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Hatadage_Polonnaruwa.jpg/1280px-Hatadage_Polonnaruwa.jpg",
+        imgLabel: { en: "Sacred Quadrangle precinct closely associated with royal patronage", si: "රාජකීය ශාසනික අනුග්‍රහය හිමිවූ දළදා මළුව පරිශ්‍රය" }
+      },
+      {
+        name: { en: "King Sahasa Malla", si: "සාහසමල්ල රජතුමා" },
+        reign: "1200 – 1202 CE",
+        importance: {
+          en: "Kalinga Monarch & Reference Point for the Buddha Era",
+          si: "කාලිංග වංශික රජු සහ බුද්ධ වර්ෂ කාල නීර්ණයට මූලාශ්‍ර සැපයූ පාලකයා"
+        },
+        achievements: {
+          en: "Half-brother of Nissanka Malla installed with general Ayasmanta's backing; his Polonnaruwa Slab Inscription precisely records his coronation date (23 August 1200 CE), an invaluable anchor in Sri Lankan chronology.",
+          si: "නිශ්ශංකමල්ල රජුගේ සොහොයුරා වූ අතර එතුමාගේ පොළොන්නරු ශිලා ලේඛනය ශ්‍රී ලංකා ඉතිහාසයේ බුද්ධ වර්ෂ කාල නීර්ණය තහවුරු කිරීමට අතිශය වැදගත් වේ."
+        },
+        monuments: { en: "Sahasa Malla Slab Inscription near Hatadage in Dalada Maluva", si: "දළදා මළුවේ හැටදාගෙය අසල සාහසමල්ල ශිලා ලේඛනය" },
+        img: "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/20160124_Sri_Lanka_3755_Polonnaruwa_sRGB_%2825470138790%29.jpg/1280px-20160124_Sri_Lanka_3755_Polonnaruwa_sRGB_%2825470138790%29.jpg",
+        imgLabel: { en: "Polonnaruwa stone epigraphy preserving royal decrees and dates", si: "රාජකීය ආඥා සහ කාල වකවානු සුරැකි පොළොන්නරු ශිලා ලේඛන" }
+      }
+    ];
+    const HISTORY_TOPICS = [
+      {
+        id: "origins",
+        title: { en: "01. Origins of Polonnaruwa", si: "01. පොළොන්නරුවේ ආරම්භය" },
+        body: {
+          en: [
+            "Known in Pali chronicles as Pulatthinagara and in inscriptions as Vijayarajapura and Jananathapuram, Polonnaruwa began as an important military and agrarian settlement along the Mahaweli Ganga floodplain during the Anuradhapura era.",
+            "Its strategic location commanded the river crossings linking the northern heartland of Rajarata with the southern principality of Ruhuna. As early as the 4th to 7th centuries CE, rulers such as King Upatissa I and King Aggabodhi IV constructed reservoirs like Topa Wewa and resided here periodically."
+          ],
+          si: [
+            "පාලි මූලාශ්‍රවල 'පුලත්ථිනගර' ලෙසත් සෙල්ලිපිවල 'විජයරාජපුර' සහ 'ජනනාථපුරම්' ලෙසත් හැඳින්වුණු පොළොන්නරුව අනුරාධපුර යුගයේ සිටම මහවැලි ගඟ අසබඩ පිහිටි උපායමාර්ගික හමුදා සහ කෘෂිකාර්මික මධ්‍යස්ථානයක් විය.",
+            "රජරට සහ රුහුණු රාජධානිය යා කරන මහවැලි තොටුපළවල් පාලනය කිරීමට මෙම ප්‍රදේශය අතිශය වැදගත් විය. ක්‍රි.ව. 4 සිට 7 වන සියවස් අතර කාලයේ උපතිස්ස සහ සිව්වන අග්බෝ වැනි රජවරු තෝපා වැව ඉදිකොට මෙහි තාවකාලිකව වාසය කළහ."
+          ]
+        }
+      },
+      {
+        id: "royal-kingdom",
+        title: { en: "02. The Ancient Royal Kingdom", si: "02. පුරාණ රාජකීය අගනුවර" },
+        body: {
+          en: [
+            "After the Chola withdrawal in 1070 CE, Polonnaruwa replaced Anuradhapura as the permanent capital of Sri Lanka for more than one and a half centuries. Unlike Anuradhapura's vast sprawling monasteries, Polonnaruwa was designed as a compact, fortified garden-city.",
+            "At its core lay the walled Inner Citadel housing the royal palace and state halls; immediately north rose the elevated Sacred Quadrangle (Dalada Maluva) enshrining the Tooth and Alms-bowl Relics, followed by concentric rings of monastic universities and parklands."
+          ],
+          si: [
+            "ක්‍රි.ව. 1070 දී චෝළ බලය අවසන් වීමෙන් පසු සියවස් එකහමාරකට අධික කාලයක් ශ්‍රී ලංකාවේ ස්ථිර අගනුවර බවට පොළොන්නරුව පත්විය. අනුරාධපුරයට වඩා සැලසුම්ගත, ආරක්ෂිත පවුරුවලින් වටවූ උද්‍යාන නගරයක් ලෙස එය ගොඩනැගුණි.",
+            "නගරයේ මධ්‍යයේ රජ මාලිගය සහ රාජ සභාව සහිත ඇතුළු නුවරත්, ඊට උතුරින් දළදා වහන්සේ වැඩසිටි දළදා මළුවත්, ඉන් ඔබ්බට ආලාහන පිරිවෙන ඇතුළු ආරාම සංකීර්ණත් සැලසුම් කර තිබුණි."
+          ]
+        }
+      },
+      {
+        id: "chola",
+        title: { en: "03. Chola Occupation (993–1070 CE)", si: "03. චෝළ පාලන සමය (993–1070)" },
+        body: {
+          en: [
+            "In the late 10th century, the South Indian Chola Empire under Rajaraja I and his son Rajendra I conquered northern Sri Lanka, annexing Rajarata as a province called Mummadi Cholamandalam.",
+            "Rather than ruling from devastated Anuradhapura, the Cholas chose Polonnaruwa—renaming it Jananathapuram—because it offered superior protection against Sinhalese counter-offensives from Ruhuna and rapid access to Trincomalee harbour."
+          ],
+          si: [
+            "10 වන සියවසේ අගභාගයේදී පළමුවන රාජරාජ සහ රාජේන්ද්‍ර චෝළ අධිරාජ්‍යයන් උතුරු ශ්‍රී ලංකාව යටත් කොට රජරට 'මුම්මඩි චෝළමණ්ඩලම්' නමින් ප්‍රාන්තයක් බවට පත් කළහ.",
+            "රුහුණෙන් එල්ල වන සිංහල ප්‍රතිප්‍රහාර පාලනය කිරීමට සහ ත්‍රිකුණාමල වරාය සමඟ සම්බන්ධ වීමට පහසු බැවින් චෝළයන් පොළොන්නරුව 'ජනනාථපුරම්' නමින් සිය අගනුවර ලෙස තෝරාගත්හ."
+          ]
+        }
+      },
+      {
+        id: "vijayabahu",
+        title: { en: "04. King Vijayabahu I", si: "04. පළමුවන විජයබාහු රජතුමා" },
+        body: {
+          en: [
+            "Born Prince Kitti in Ruhuna, Vijayabahu I spent over fifteen years building resistance networks in southern and central Sri Lanka against overwhelming Chola garrisons.",
+            "Synchronizing two armies advancing along western and eastern corridors in 1070 CE, he besieged and captured Polonnaruwa, earning acclaim as one of the island's greatest military strategists and restorers of Buddhist kingship."
+          ],
+          si: [
+            "රුහුණේ කිත්ති කුමරු ලෙස උපත ලැබූ විජයබාහු රජතුමා වසර පහළොවකට අධික කාලයක් රුහුණේ සහ මධ්‍යම කඳුකරයේ සංවිධානාත්මක සටන් මෙහෙයවමින් චෝළ බලයට අභියෝග කළේය.",
+            "ක්‍රි.ව. 1070 දී බටහිර සහ නැගෙනහිර මාර්ග දෙකකින් සේනා මෙහෙයවා පොළොන්නරුව අත්පත් කරගත් එතුමා දිවයිනේ බෞද්ධ රාජ්‍යත්වය යළි ස්ථාපිත කළේය."
+          ]
+        }
+      },
+      {
+        id: "liberation",
+        title: { en: "05. Liberation & Reconstruction", si: "05. නිදහස සහ රාජ්‍ය ප්‍රතිසංවිධානය" },
+        body: {
+          en: [
+            "Following the 1070 liberation, decades of warfare had depleted Sri Lanka's ordained monastic lineage and fractured irrigation canals. King Vijayabahu I dispatched envoys to King Anawrahta of Pagan (Burma) to invite senior monks and restore the Upasampada ordination.",
+            "He also maintained disciplined Tamil Velakkara mercenaries to guard the newly constructed Atadage Tooth Relic temple, demonstrating pragmatic statecraft and religious tolerance."
+          ],
+          si: [
+            "1070 නිදහසෙන් පසු දීර්ඝ යුද්ධ හේතුවෙන් බිඳවැටී තිබූ භික්ෂු ශාසනය නගාසිටුවීමට විජයබාහු රජතුමා බුරුමයේ අනුරුද්ධ රජු වෙත දූතයන් යවා උපසම්පදා විනය කර්මය යළි පිහිටුවීය.",
+            "එතුමා අටදාගෙය ඉදිකොට ශ්‍රී දන්ත ධාතූන් වහන්සේ ආරක්ෂා කිරීම වේලක්කාර ද්‍රවිඩ සේනාංකයට පැවරීමෙන් එවකට පැවති රාජ්‍ය තාන්ත්‍රික සහ ආගමික සහජීවනය පිළිබිඹු වේ."
+          ]
+        }
+      },
+      {
+        id: "parakramabahu",
+        title: { en: "06. King Parakramabahu I", si: "06. මහා පරාක්‍රමබාහු රජතුමා" },
+        body: {
+          en: [
+            "Ascending the throne in 1153 CE after unifying the three regional kingdoms—Dakkhinadesa, Rajarata, and Ruhuna—King Parakramabahu I inaugurated the most dynamic thirty-three-year reign in medieval Sri Lanka.",
+            "His statecraft combined centralized hydraulic administration, agricultural expansion, monastic reform under Mahakassapa Thera (1165 CE), and overseas diplomatic and military expeditions to South India and Bagan."
+          ],
+          si: [
+            "දක්ඛිණදේශය, රජරට සහ රුහුණ යන ත්‍රිසිංහලයම එක්සේසත් කොට ක්‍රි.ව. 1153 දී සිංහාසනාරූඪ වූ මහා පරාක්‍රමබාහු රජතුමා වසර 33ක් පුරා රට අසමසම දියුණුවකට ගෙන ගියේය.",
+            "1165 වසරේ මහාකස්සප හිමියන්ගේ ප්‍රධානත්වයෙන් ත්‍රිනිකාය සමගි කිරීම, විශාල වැව් අමුණු ඉදිකිරීම සහ දකුණු ඉන්දියාව හා බුරුමය සමඟ විදේශ සබඳතා පැවැත්වීම එතුමාගේ පාලනයේ ප්‍රධාන ලක්ෂණයන්ය."
+          ]
+        }
+      },
+      {
+        id: "golden-age",
+        title: { en: "07. The Golden Age of Polonnaruwa", si: "07. පොළොන්නරුවේ ස්වර්ණමය යුගය" },
+        body: {
+          en: [
+            "Under Parakramabahu I and Nissanka Malla, Polonnaruwa flourished as a luminous Asian metropolis famed for rice surpluses—earning Sri Lanka the historical epithet 'Granary of the East'—and flourishing Pali and Sinhala literature.",
+            "Scholars composed authoritative commentaries, monastic hospitals treated patients with carved medicinal troughs, and royal gardens like Nandana Uyana and Deepa Uyana showcased urban planning far ahead of its time."
+          ],
+          si: [
+            "මහා පරාක්‍රමබාහු සහ නිශ්ශංකමල්ල යුගවලදී පොළොන්නරුව 'පෙරදිග ධාන්‍යාගාරය' ලෙස විරුදාවලි ලබමින් ආර්ථික හා සංස්කෘතික උච්චතම අවධියට ළඟා විය.",
+            "ආලාහන පිරිවෙන් රෝහලේ බෙහෙත් ඔරු වැනි වෛද්‍ය සේවාවන්, පාලි හා සිංහල ටීකා සාහිත්‍යය සහ නන්දන උයන, දීප උයන වැනි නගර උද්‍යාන මෙම ස්වර්ණමය යුගයේ සාක්ෂි වේ."
+          ]
+        }
+      },
+      {
+        id: "nissanka-malla",
+        title: { en: "08. King Nissanka Malla", si: "08. නිශ්ශංකමල්ල රජතුමා" },
+        body: {
+          en: [
+            "Ruling from 1187 to 1196 CE, King Nissanka Malla of the Kalinga dynasty demonstrated remarkable devotion to monumental architecture and public record-keeping.",
+            "He constructed Rankoth Vehera, Hatadage, and Nissanka Latha Mandapaya, completed the Vatadage stone terrace, and erected more surviving stone inscriptions—including the 25-ton Gal Potha—than any other Sri Lankan monarch."
+          ],
+          si: [
+            "ක්‍රි.ව. 1187 සිට 1196 දක්වා රජකම් කළ කාලිංග වංශික නිශ්ශංකමල්ල රජතුමා පොළොන්නරුවේ විශිෂ්ටතම කලා හා ගෘහ නිර්මාණ රැසක් බිහි කළේය.",
+            "රන්කොත් වෙහෙර, හැටදාගෙය, නිශ්ශංක ලතා මණ්ඩපය සහ ටොන් 25ක් බර ගල්පොත ඇතුළු ශිලා ලේඛන රැසක් එතුමා විසින් කරවන ලදී."
+          ]
+        }
+      },
+      {
+        id: "irrigation",
+        title: { en: "09. Ancient Irrigation Technology", si: "09. පුරාණ ශ්‍රී ලාංකේය වාරි තාක්ෂණය" },
+        body: {
+          en: [
+            "Polonnaruwa's prosperity rested on sophisticated hydraulic science perfected over a millennium: inter-basin river diversions, cascade reservoir chains, stone anicuts, and the ingenious bisokotuwa (valve pit) that regulated high-pressure outflow without eroding earthen bunds.",
+            "Massive canals such as the Elahera–Minneriya–Giritale–Kavudulla network and the Angamadilla Anicut feeding Parakrama Samudra sustained multi-harvest cultivation across the dry zone."
+          ],
+          si: [
+            "පොළොන්නරුවේ සෞභාග්‍යය රඳා පැවතියේ බිසෝකොටු තාක්ෂණය, අමුණු, එල්ලංගා වැව් පද්ධති සහ ගංගා හරවා ජලය ගෙන එන මහා ඇළ මාර්ග පද්ධති මතය.",
+            "ඇළහැර-මින්නේරිය-ගිරිතලේ ජල ජාලය සහ අඹන් ගඟ හරස් කළ අංගමැඩිල්ල අමුණ මගින් පරාක්‍රම සමුද්‍රය ඇතුළු වියළි කලාපීය කෙත්වතු සරු කරන ලදී."
+          ]
+        }
+      },
+      {
+        id: "architecture",
+        title: { en: "10. Ancient Architecture", si: "10. පුරාණ ගෘහ නිර්මාණ ශිල්පය" },
+        body: {
+          en: [
+            "Polonnaruwa builders achieved extraordinary structural synthesis, uniting traditional Sinhalese brick stupas and circular vatadages with towering vaulted brick gedige image houses (Thuparama, Lankatilaka, Tivanka).",
+            "Lime mortar of exceptional tensile strength, precision granite masonry, terraced monastic hospitals, and seven-storied royal brick palaces showcase mastery across domestic, civic, and sacred design."
+          ],
+          si: [
+            "පොළොන්නරු යුගයේ ගෘහ නිර්මාණ ශිල්පීන් වෘත්තාකාර වටදාගෙය, විශාල ගඩොල් ස්තූප සහ ථූපාරාමය, ලංකාතිලකය වැනි ආරුක්කු වහල සහිත ගෙඩිගේ විහාර නිර්මාණය කළහ.",
+            "ශක්තිමත් හුණු බදාම, සූක්ෂ්ම කළුගල් කැටයම් සහ බහු මහල් රාජ මාලිගා එවකට පැවති තාක්ෂණික දියුණුව පෙන්වයි."
+          ]
+        }
+      },
+      {
+        id: "buddhist",
+        title: { en: "11. Buddhist Heritage", si: "11. බෞද්ධ උරුමය" },
+        body: {
+          en: [
+            "Polonnaruwa served as a vibrant international centre of Theravada Buddhism. Following the 1165 Sangha unification council, monks from Burma, Thailand, and Cambodia studied at Polonnaruwa's great monastic institutions.",
+            "The Dalada Maluva housed the Sacred Tooth Relic—the palladium of Sinhalese kingship—in successive shrines (Atadage and Hatadage), while Alahana Pirivena operated as a fully planned monastic university complete with chapter houses, libraries, and an infirmary."
+          ],
+          si: [
+            "1165 ශාසන සංශෝධනයෙන් පසු ථේරවාදී බුදුදහමේ ජාත්‍යන්තර මධ්‍යස්ථානයක් ලෙස පොළොන්නරුව ප්‍රකට වූ අතර බුරුමය, තායිලන්තය වැනි රටවල භික්ෂූන් මෙහි අධ්‍යාපනය ලැබූහ.",
+            "රාජ්‍යත්වයේ සංකේතය වූ ශ්‍රී දළදා වහන්සේ අටදාගෙයි හා හැටදාගෙයි වැඩසිටි අතර ආලාහන පිරිවෙන සම්පූර්ණ විශ්වවිද්‍යාලයක ආකාරයෙන් ක්‍රියාත්මක විය."
+          ]
+        }
+      },
+      {
+        id: "hindu",
+        title: { en: "12. Hindu Heritage", si: "12. හින්දු උරුමය" },
+        body: {
+          en: [
+            "Scattered across Polonnaruwa stand more than a dozen Hindu temples dedicated to Shiva, Vishnu, and Kali—most built between the 11th-century Chola era and the 13th century.",
+            "Shiva Devalaya No. 2 and No. 1 are celebrated for their Chola and Pandyan stone carvings and for the remarkable bronze statues of Nataraja, Parvati, and Saiva saints preserved today in Sri Lankan museums."
+          ],
+          si: [
+            "චෝළ පාලන සමයේ සිට 13 වන සියවස දක්වා කාලය තුළ ඉදිවූ ශිව, විෂ්ණු සහ කාලි දේවාල දහයකට අධික සංඛ්‍යාවක් පොළොන්නරු පුරාවිද්‍යා කලාපයේ පිහිටා ඇත.",
+            "ශිව දේවාල අංක 1 සහ අංක 2 හි ගෘහ නිර්මාණ ශිල්පය මෙන්ම එහි කැණීම්වලින් හමුවූ නටරාජා සහ පාර්වතී ලෝකඩ ප්‍රතිමා ලෝක ප්‍රසිද්ධය."
+          ]
+        }
+      },
+      {
+        id: "art",
+        title: { en: "13. Ancient Art & Sculpture", si: "13. පුරාණ කලා හා මූර්ති ශිල්පය" },
+        body: {
+          en: [
+            "Polonnaruwa art bridges classical Anuradhapura serenity with medieval expressive power. The Gal Vihara rock reliefs achieve psychological depth rarely matched in Asian stone carving, while Tivanka Pilimage preserves luminous tempera frescoes.",
+            "Notice how the Polonnaruwa moonstone (sandakada pahana) subtly omitted the bull—reflecting cultural reverence for the sacred animal under Hindu influence—while elevating floral scrolls, dwarfs (gana), and Nagaraja guardians."
+          ],
+          si: [
+            "ගල් විහාරයේ කළුගල් මූර්තිවල ඇති භාවපූර්ණ ස්වභාවය සහ තිවංක පිළිමගෙයි ජාතක කතා බිතුසිතුවම් පොළොන්නරු කලාවේ විශිෂ්ටත්වය පෙන්වයි.",
+            "හින්දු සංස්කෘතික බලපෑම මත පොළොන්නරු සඳකඩපහණින් ගව රූපය ඉවත් කර නෙළුම් මල්, ගණ රූප සහ නාගරාජ මුරගල් කැටයම් ඉතා සියුම්ව නිර්මාණය කර ඇත."
+          ]
+        }
+      },
+      {
+        id: "decline",
+        title: { en: "14. Decline of the Kingdom", si: "14. රාජධානියේ පිරිහීම" },
+        body: {
+          en: [
+            "Following Nissanka Malla's death in 1196 CE, bitter factional struggles between the Kalinga and Pandya court factions eroded central authority over fifteen turbulent years.",
+            "In 1215 CE, the devastating invasion of Kalinga Magha shattered Rajarata's administrative and hydraulic infrastructure. Although southern rulers briefly revisited Polonnaruwa later in the 13th century, the Sinhalese capital shifted permanently southwest toward Dambadeniya, Yapahuwa, and Kandy."
+          ],
+          si: [
+            "ක්‍රි.ව. 1196 දී නිශ්ශංකමල්ල රජුගේ අභාවයෙන් පසු කාලිංග සහ පාණ්ඩ්‍ය පාර්ශ්ව අතර ඇතිවූ බල අරගල නිසා රාජ්‍ය පාලනය දුර්වල විය.",
+            "ක්‍රි.ව. 1215 කාලිංග මාඝගේ ආක්‍රමණයෙන් වාරි පද්ධතිය හා නගරය විනාශ වීමත් සමඟ රාජධානිය දඹදෙණිය, යාපහුව හා නිරිතදිග දෙසට සංක්‍රමණය විය."
+          ]
+        }
+      },
+      {
+        id: "unesco",
+        title: { en: "15. UNESCO World Heritage Recognition", si: "15. යුනෙස්කෝ ලෝක උරුම පිළිගැනීම" },
+        body: {
+          en: [
+            "In 1982, UNESCO inscribed the Ancient City of Polonnaruwa on the World Heritage List, recognizing its monuments as extraordinary surviving testimony to Sri Lanka's twelfth-century civilization.",
+            "Supported by the Cultural Triangle Programme (Department of Archaeology and Central Cultural Fund), conservationists stabilized monumental brick temples, documented inscriptions, and protected the ecological park setting."
+          ],
+          si: [
+            "1982 වසරේදී යුනෙස්කෝ සංවිධානය විසින් පොළොන්නරුව පුරාණ නගරය ලෝක උරුමයක් ලෙස ප්‍රකාශයට පත් කරන ලදී.",
+            "සංස්කෘතික ත්‍රිකෝණ ව්‍යාපෘතිය හරහා පුරාවිද්‍යා දෙපාර්තමේන්තුව සහ මධ්‍යම සංස්කෘතික අරමුදල මෙහි පුරාවස්තු සංරක්ෂණය කරයි."
+          ]
+        }
+      },
+      {
+        id: "modern",
+        title: { en: "16. Modern Polonnaruwa", si: "16. නූතන පොළොන්නරුව" },
+        body: {
+          en: [
+            "Today, Polonnaruwa unites two worlds: the tranquil, tree-shaded UNESCO archaeological park beside Parakrama Samudra, and a thriving agricultural district in Sri Lanka's North Central Province.",
+            "Restored in the 20th century, Parakrama Samudra once again irrigates tens of thousands of hectares of paddy fields, while Kaduruwela and Polonnaruwa New Town welcome travellers, researchers, and pilgrims from across the globe."
+          ],
+          si: [
+            "අද පොළොන්නරුව යනු සුන්දර පුරාවිද්‍යා උරුම කලාපයත්, උතුරු මැද පළාතේ සශ්‍රීක කෘෂිකාර්මික දිස්ත්‍රික්කයත් එක්තැන් වූ ප්‍රදේශයකි.",
+            "විසිවන සියවසේදී ප්‍රතිසංස්කරණය කළ පරාක්‍රම සමුද්‍රය අදටත් කුඹුරු හෙක්ටයාර දහස් ගණනක් පෝෂණය කරන අතර කදුරුවෙල සහ නව නගරය දෙස් විදෙස් සංචාරකයින් පිළිගනී."
+          ]
+        }
+      }
+    ];
+
+    const SAMUDRA_PANELS = [
+      {
+        title: { en: "History & Construction", si: "ඉතිහාසය සහ ඉදිකිරීම" },
+        body: {
+          en: "Commissioned by King Parakramabahu I (1153–1186 CE), Parakrama Samudra merged five pre-existing reservoirs—including Topa Wewa and Dumbutulu Wewa—into a unified inland sea with a 14 km earthen dam.",
+          si: "පළමුවන පරාක්‍රමබාහු රජු (1153–1186) විසින් තෝපා වැව, දුඹුටුළු වැව ඇතුළු වැව් පහක් එක්කොට කිලෝමීටර් 14ක වැව් බැම්මකින් නිර්මාණය කරන ලදී."
+        }
+      },
+      {
+        title: { en: "Bisokotuwa Engineering", si: "බිසෝකොටු වාරි තාක්ෂණය" },
+        body: {
+          en: "Equipped with ancient stone valve-pits (bisokotuwa) and feeder canals diverted from the Amban Ganga at Angamadilla, the reservoir safely regulated immense water pressure across seasonal monsoons.",
+          si: "අංගමැඩිල්ල අමුණෙන් අඹන් ගඟ හරවා ජලය ලබාගත් අතර කළුගල් බිසෝකොටු මගින් ජල පීඩනය ආරක්ෂිතව පාලනය කරන ලදී."
+        }
+      },
+      {
+        title: { en: "Agricultural Abundance", si: "කෘෂිකාර්මික වැදගත්කම" },
+        body: {
+          en: "Distributary channels irrigated vast rice terraces throughout Polonnaruwa, enabling two to three harvests annually and turning the dry-zone kingdom into an agrarian powerhouse.",
+          si: "වසරකට කන්න දෙක තුනක් වී වගා කිරීමට ජලය සැපයූ මෙම මහා ජලාශය රජරට කෘෂි ආර්ථිකයේ හදවත විය."
+        }
+      },
+      {
+        title: { en: "Living Ecological Beauty", si: "ස්වාභාවික සුන්දරත්වය" },
+        body: {
+          en: "Bordered by royal ruins like Deepa Uyana and Potgul Vehera, the lakefront shelters waterbirds, pelicans, and dramatic golden sunsets mirrored across tranquil waters.",
+          si: "දීප උයන හා පොත්ගුල් වෙහෙර අසබඩ පිහිටි මෙම ජලාශය ජලජ පක්ෂීන්ගෙන් හා මනරම් සැඳෑ දසුන්වලින් පිරි සජීවී උරුමයකි."
+        }
+      }
+    ];
+
+    const UNESCO_PANELS = [
+      {
+        title: { en: "1982 UNESCO Inscription", si: "1982 යුනෙස්කෝ ලියාපදිංචිය" },
+        body: {
+          en: "Inscribed in 1982 under UNESCO Cultural Criteria (i), (iii), and (vi) as the Ancient City of Polonnaruwa—celebrated as a supreme achievement of medieval town planning and hydraulic civilization.",
+          si: "මධ්‍යකාලීන නගර නිර්මාණකරණයේ සහ වාරි ශිෂ්ටාචාරයේ විශිෂ්ට සාක්ෂියක් ලෙස 1982 දී යුනෙස්කෝ ලෝක උරුම ලැයිස්තුවට ඇතුළත් කෙරුණි."
+        }
+      },
+      {
+        title: { en: "Architectural Synthesis", si: "ගෘහ නිර්මාණ සංකලනය" },
+        body: {
+          en: "Preserves side-by-side Buddhist stupas, circular relic houses, vaulted gediges, and Chola stone Hindu shrines reflecting South and Southeast Asian artistic exchange.",
+          si: "බෞද්ධ දාගැබ්, වටදාගෙවල්, ගෙඩිගේ විහාර සහ චෝළ හින්දු කෝවිල් එකම නගර පරිශ්‍රයක සුසංයෝගීව ආරක්ෂා වී තිබේ."
+        }
+      },
+      {
+        title: { en: "Cultural & Spiritual Value", si: "සංස්කෘතික හා ආගමික අගය" },
+        body: {
+          en: "Monuments like Gal Vihara and Vatadage remain deeply revered centres of living Buddhist devotion, attracting pilgrims alongside international historians.",
+          si: "ගල් විහාරය සහ වටදාගෙය වැනි ස්ථාන අදටත් සජීවී බෞද්ධ වන්දනාමානයට පාත්‍ර වන අධ්‍යාත්මික පුදබිම් වේ."
+        }
+      },
+      {
+        title: { en: "Conservation & Protection", si: "සංරක්ෂණය සහ ආරක්ෂාව" },
+        body: {
+          en: "Protected under Sri Lanka's Antiquities Ordinance and managed jointly by the Department of Archaeology and the Central Cultural Fund to preserve fragile plaster, brick, and stone.",
+          si: "පුරාවස්තු ආඥා පනත යටතේ පුරාවිද්‍යා දෙපාර්තමේන්තුව සහ මධ්‍යම සංස්කෘතික අරමුදල මගින් නිරන්තර සංරක්ෂණ කටයුතු සිදු කෙරේ."
+        }
+      }
+    ];
+
+    const MAP_LOCATIONS = [
+      { id: "museum", title: { en: "Polonnaruwa Museum", si: "පොළොන්නරුව කෞතුකාගාරය" }, lat: 7.9344, lng: 80.9969, siteId: null },
+      { id: "parakrama-samudra", title: { en: "Parakrama Samudra", si: "පරාක්‍රම සමුද්‍රය" }, lat: 7.9325, lng: 80.9858, siteId: "parakrama-samudra" },
+      { id: "royal-palace", title: { en: "Royal Palace", si: "රජ මාලිගය" }, lat: 7.9403, lng: 81.0007, siteId: "royal-palace" },
+      { id: "vatadage", title: { en: "Polonnaruwa Vatadage", si: "පොළොන්නරුව වටදාගෙය" }, lat: 7.9472, lng: 81.0031, siteId: "vatadage" },
+      { id: "rankoth-vehera", title: { en: "Rankoth Vehera", si: "රන්කොත් වෙහෙර" }, lat: 7.9539, lng: 81.0033, siteId: "rankoth-vehera" },
+      { id: "lankatilaka", title: { en: "Lankatilaka Vihara", si: "ලංකාතිලක පිළිමගෙය" }, lat: 7.9585, lng: 81.0037, siteId: "lankatilaka" },
+      { id: "kiri-vehera", title: { en: "Kiri Vehera", si: "කිරි වෙහෙර" }, lat: 7.9598, lng: 81.0037, siteId: "kiri-vehera" },
+      { id: "gal-vihara", title: { en: "Gal Vihara", si: "ගල් විහාරය" }, lat: 7.9658, lng: 81.0052, siteId: "gal-vihara" },
+      { id: "tivanka", title: { en: "Tivanka Pilimage", si: "තිවංක පිළිමගෙය" }, lat: 7.9770, lng: 81.0061, siteId: "tivanka" }
+    ];
+
+    const GUIDE_ITEMS = [
+      {
+        title: { en: "Best Time to Visit", si: "සංචාරයට හොඳම කාලය" },
+        body: {
+          en: "Dry weather typically prevails from May to September and during January–March. Arrive early in the morning (around sunrise) or late afternoon to experience warm golden light and cooler temperatures across the open granite terraces.",
+          si: "මැයි සිට සැප්තැම්බර් දක්වා සහ ජනවාරි–මාර්තු කාලය වියළි කාලගුණයක් පවතී. උදෑසන හිරු උදාවත් සමඟ හෝ සවස් කාලයේ සංචාරය කිරීම සිසිල් හා මනරම් අත්දැකීමක් ලබාදෙයි."
+        }
+      },
+      {
+        title: { en: "How to Reach Polonnaruwa", si: "පොළොන්නරුවට පැමිණෙන ආකාරය" },
+        body: {
+          en: "Located ~216 km northeast of Colombo (~4.5 to 5.5 hours by road via Kurunegala–Dambulla–Habarana). Direct intercity buses and the Batticaloa-line train stop at Kaduruwela (Polonnaruwa Railway Station), just minutes from the ancient city.",
+          si: "කොළඹ සිට කුරුණෑගල–දඹුල්ල–හබරණ හරහා කි.මී. 216ක් දුරින් පිහිටා ඇත. බස් රථ සහ මඩකලපුව දුම්රිය මාර්ගයෙන් කදුරුවෙල දුම්රිය ස්ථානය වෙත පහසුවෙන් ළඟා විය හැකිය."
+        }
+      },
+      {
+        title: { en: "Cycling Around the Ancient City", si: "බයිසිකලයෙන් නගරය නැරඹීම" },
+        body: {
+          en: "The archaeological monuments stretch roughly 5 km from south to north along flat, shaded park lanes. Renting a bicycle near the Archaeological Museum or Parakrama Samudra bund is the most rewarding, eco-friendly way to explore.",
+          si: "දකුණේ සිට උතුරට කි.මී. 5ක් පමණ විහිදෙන සමතලා ගස් සෙවණ සහිත මාර්ගවල බයිසිකලයෙන් ගමන් කිරීම ඉතා ප්‍රියජනක හා පරිසර හිතකාමී ක්‍රමයකි."
+        }
+      },
+      {
+        title: { en: "Sacred Site Etiquette", si: "පූජනීය ස්ථාන ආචාරධර්ම" },
+        body: {
+          en: "Modest attire covering shoulders and knees is essential at sacred Buddhist and Hindu shrines. Remove shoes and hats before stepping onto temple terraces such as Vatadage, Kiri Vehera, and Gal Vihara.",
+          si: "පූජනීය ස්ථානවලට පිවිසීමේදී උරහිස් සහ දණහිස් වැසෙන සුදුසු ඇඳුම් ඇඳීම, පාවහන් හා හිස්වැසුම් ගලවා ඇතුළු වීම අත්‍යවශ්‍ය වේ."
+        }
+      },
+      {
+        title: { en: "Photography & Conservation Rules", si: "ඡායාරූපකරණ හා සංරක්ෂණ නීති" },
+        body: {
+          en: "Never pose with your back turned to a Buddha statue, never climb onto ancient brick walls, stupas, or carved stone reliefs, and avoid flash inside Tivanka Pilimage to protect fragile 12th-century pigments.",
+          si: "බුද්ධ ප්‍රතිමා වෙත පිටුපා ඡායාරූප ගැනීමෙන්, පැරණි ගඩොල් බිත්ති හා කැටයම් මත නැගීමෙන් සහ තිවංක බිතුසිතුවම් සඳහා ෆ්ලෑෂ් භාවිතයෙන් වළකින්න."
+        }
+      },
+      {
+        title: { en: "Official Tickets & What to Bring", si: "ප්‍රවේශපත්‍ර සහ රැගෙන යා යුතු දෑ" },
+        body: {
+          en: "Carry drinking water, sun protection, and thick socks for warm stone pavements. Because admission fees and opening hours can change, always verify current visitor details with the official Central Cultural Fund (ccf.gov.lk) or Department of Archaeology prior to arrival.",
+          si: "පානීය ජලය, හිරු ආවරණ සහ උණුසුම් ගල් මළු සඳහා මේස් යුගලක් රැගෙන යන්න. ප්‍රවේශ ගාස්තු හා විවෘත වේලාවන් සඳහා මධ්‍යම සංස්කෘතික අරමුදලේ (ccf.gov.lk) නිල වෙබ් අඩවිය පරීක්ෂා කරන්න."
+        }
+      }
+    ];
+    // =========================================================================
+    // COMPLETE ENGLISH & SINHALA TRANSLATION DICTIONARY
+    // =========================================================================
+    const TRANSLATIONS = {
+      en: {
+        "nav.home": "Home",
+        "nav.history": "History",
+        "nav.kings": "Kings",
+        "nav.sites": "Heritage Sites",
+        "nav.gallery": "Photo Gallery",
+        "nav.engineering": "Ancient Engineering",
+        "nav.map": "Interactive Map",
+        "nav.guide": "Travel Guide",
+        "nav.about": "About",
+        "hero.kicker": "UNESCO World Heritage City · North Central Province, Sri Lanka",
+        "hero.subtitle": "The Ancient Royal Kingdom of Sri Lanka",
+        "hero.tagline": "Discover the Timeless Legacy of an Ancient Kingdom.",
+        "hero.cta1": "Explore Polonnaruwa",
+        "hero.cta2": "Discover History",
+        "hero.cta3": "Photo Gallery",
+        "hero.cta4": "Heritage Sites",
+        "hero.scroll": "Scroll to Explore",
+        "gallery.kicker": "Cinematic 3D Coverflow Archive",
+        "gallery.title": "POLONNARUWA PHOTO GALLERY",
+        "gallery.lead": "Twenty monumental landmarks of the medieval capital in a continuous 3D exhibition. Click any centre photograph for fullscreen inspection, or drag, swipe, and use arrow keys.",
+        "gallery.prev": "Previous",
+        "gallery.next": "Next",
+        "gallery.play": "Play",
+        "gallery.pause": "Pause",
+        "gallery.dirR2L": "Flow: Right to Left",
+        "gallery.dirL2R": "Flow: Left to Right",
+        "gallery.fullscreen": "Fullscreen Viewer",
+        "sites.kicker": "Sacred Precincts & Royal Monuments",
+        "sites.title": "Heritage Attractions of Polonnaruwa",
+        "sites.lead": "Explore the granite shrines, circular relic houses, lotus baths, and royal palaces that define Sri Lanka's second medieval capital.",
+        "sites.explore": "Explore More",
+        "sites.photos": "View Photos",
+        "sites.maps": "Open in Google Maps",
+        "history.kicker": "Chronicles of Pulathisipura",
+        "history.title": "Complete History of Polonnaruwa",
+        "history.lead": "From an ancient strategic outpost along the Mahaweli frontier to the cosmopolitan jewel of twelfth-century South Asia.",
+        "timeline.kicker": "Chronological Turning Points",
+        "timeline.title": "Animated Historical Timeline",
+        "timeline.lead": "Trace the transformation of Polonnaruwa from early settlements and Chola rule through its Golden Age to UNESCO preservation in 1982.",
+        "timeline.more": "Read Historical Detail",
+        "timeline.less": "Show Less",
+        "kings.kicker": "Sovereigns & Patronage",
+        "kings.title": "Monarchs of Polonnaruwa",
+        "kings.lead": "The rulers who unified the island, engineered vast hydraulic reservoirs, and raised monumental architecture in stone and brick.",
+        "kings.reign": "Reign",
+        "kings.achievements": "Major Achievements",
+        "kings.monuments": "Associated Monuments",
+        "samudra.kicker": "Hydraulic Civilization",
+        "samudra.title": "Parakrama Samudra — The Inland Sea",
+        "samudra.lead": "King Parakramabahu I famously declared that not even a single drop of rainwater should flow into the ocean without serving the people.",
+        "unesco.kicker": "Global Cultural Recognition · 1982",
+        "unesco.title": "UNESCO World Heritage Site",
+        "unesco.lead": "Inscribed on the UNESCO World Heritage List in 1982 as the Ancient City of Polonnaruwa for its outstanding universal architectural and hydraulic testimony.",
+        "map.kicker": "Geographic Orientation & Navigation",
+        "map.title": "Interactive Polonnaruwa Map",
+        "map.lead": "Select any monument on the interactive map or directory below to inspect its position along the north–south archaeological axis and open direct Google Maps navigation.",
+        "map.directory": "Key Heritage Coordinates",
+        "map.directions": "Get Directions (Google Maps)",
+        "guide.kicker": "Visitor Planning & Cultural Etiquette",
+        "guide.title": "Polonnaruwa Travel Guide",
+        "guide.lead": "Practical, respectful guidance for exploring the sprawling archaeological zone comfortably—check official Sri Lankan heritage portals prior to arrival for current admission schedules.",
+        "guide.itineraryTitle": "Suggested One-Day Sightseeing Itinerary",
+        "guide.itineraryBody": "Morning (Sunrise): Start at Parakrama Samudra bund and the Archaeological Museum, then cycle to the Royal Palace, Audience Hall, and Dalada Maluva (Vatadage, Hatadage, Nissanka Latha Mandapaya, Sathmahal Prasada). Late Morning: Continue north to Pabalu Vehera, Shiva Devalaya No. 2, and Rankoth Vehera. Afternoon: Rest during peak heat, then visit Alahana Pirivena (Lankatilaka & Kiri Vehera), Gal Vihara in warm late-afternoon light, Nelum Pokuna, and Tivanka Pilimage.",
+        "guide.official": "Official Heritage Portal (Central Cultural Fund)",
+        "footer.subtitle": "The Ancient Royal Kingdom of Sri Lanka",
+        "footer.blurb": "Preserving the memory of Sri Lanka's medieval capital, sacred stone sanctuaries, and hydraulic civilization.",
+        "footer.quick": "Quick Navigation",
+        "footer.sites": "Key Monuments",
+        "mon.galvihara": "Gal Vihara",
+        "mon.vatadage": "Polonnaruwa Vatadage",
+        "mon.palace": "Royal Palace",
+        "mon.samudra": "Parakrama Samudra",
+        "modal.location": "Location",
+        "modal.significance": "Historical Significance"
+      },
+      si: {
+        "nav.home": "මුල් පිටුව",
+        "nav.history": "ඉතිහාසය",
+        "nav.kings": "රජවරු",
+        "nav.sites": "උරුම ස්ථාන",
+        "nav.gallery": "ඡායාරූප ගැලරිය",
+        "nav.engineering": "වාරි තාක්ෂණය",
+        "nav.map": "සිතියම",
+        "nav.guide": "සංචාරක මඟපෙන්වීම",
+        "nav.about": "යුනෙස්කෝ උරුමය",
+        "hero.kicker": "යුනෙස්කෝ ලෝක උරුම නගරය · උතුරු මැද පළාත, ශ්‍රී ලංකාව",
+        "hero.subtitle": "ශ්‍රී ලංකාවේ පුරාණ රාජකීය අගනුවර",
+        "hero.tagline": "පුරාණ රාජධානියක අමරණීය උරුමය සොයා යන්න.",
+        "hero.cta1": "පොළොන්නරුව ගවේෂණය",
+        "hero.cta2": "ඉතිහාසය දැනගන්න",
+        "hero.cta3": "ඡායාරූප ගැලරිය",
+        "hero.cta4": "ඓතිහාසික ස්ථාන",
+        "hero.scroll": "පහළට ගමන් කරන්න",
+        "gallery.kicker": "ත්‍රිමාණ සිනමාත්මක ඡායාරූප එකතුව",
+        "gallery.title": "පොළොන්නරුව ඡායාරූප ගැලරිය",
+        "gallery.lead": "පොළොන්නරුවේ ප්‍රධාන ඓතිහාසික ස්මාරක විස්සක ත්‍රිමාණ ප්‍රදර්ශනය. සම්පූර්ණ තිරයේ බැලීමට මැද ඡායාරූපය ක්ලික් කරන්න.",
+        "gallery.prev": "පෙර",
+        "gallery.next": "ඊළඟ",
+        "gallery.play": "ධාවනය",
+        "gallery.pause": "නවතන්න",
+        "gallery.dirR2L": "ගමන් දිශාව: දකුණේ සිට වමට",
+        "gallery.dirL2R": "ගමන් දිශාව: වමේ සිට දකුණට",
+        "gallery.fullscreen": "සම්පූර්ණ තිර දසුන",
+        "sites.kicker": "පූජනීය පරිශ්‍ර සහ රාජකීය ස්මාරක",
+        "sites.title": "පොළොන්නරුවේ ඓතිහාසික උරුම ස්ථාන",
+        "sites.lead": "ශ්‍රී ලංකාවේ දෙවන මධ්‍යකාලීන අගනුවර හැඩගැස්වූ ශෛලමය විහාර, වටදාගෙවල්, නෙළුම් පොකුණ සහ රාජ මාලිගා ගවේෂණය කරන්න.",
+        "sites.explore": "වැඩි විස්තර",
+        "sites.photos": "ඡායාරූප බලන්න",
+        "sites.maps": "Google Maps හි බලන්න",
+        "history.kicker": "පුලතිසිපුර වංශකතාව",
+        "history.title": "පොළොන්නරුවේ සම්පූර්ණ ඉතිහාසය",
+        "history.lead": "මහවැලි ගංතෙර මුරපොළක සිට 12 වන සියවසේ දකුණු ආසියාවේ දීප්තිමත්ම අගනුවර දක්වා ගමන් මග.",
+        "timeline.kicker": "ඓතිහාසික සන්ධිස්ථාන",
+        "timeline.title": "සජීවී ඓතිහාසික කාලරේඛාව",
+        "timeline.lead": "පැරණි ජනාවාස හා චෝළ පාලනයේ සිට ස්වර්ණමය යුගය හරහා 1982 යුනෙස්කෝ ලෝක උරුම ප්‍රකාශනය දක්වා විකාශනය.",
+        "timeline.more": "වැඩිදුර විස්තර",
+        "timeline.less": "හකුළන්න",
+        "kings.kicker": "රාජ්‍ය පාලනය සහ අනුග්‍රහය",
+        "kings.title": "පොළොන්නරුවේ රජවරු සහ රැජිනියන්",
+        "kings.lead": "දිවයින එක්සේසත් කොට මහා වාරි කර්මාන්ත හා අමරණීය ගෘහ නිර්මාණ බිහි කළ පාලකයෝ.",
+        "kings.reign": "රාජ්‍ය කාලය",
+        "kings.achievements": "ප්‍රධාන ජයග්‍රහණ",
+        "kings.monuments": "සම්බන්ධ ස්මාරක",
+        "samudra.kicker": "වාරි ශිෂ්ටාචාරය",
+        "samudra.title": "පරාක්‍රම සමුද්‍රය — අභ්‍යන්තර මුහුද",
+        "samudra.lead": "අහසින් වැටෙන එකදු දිය බිඳක් හෝ මිනිසුන්ගේ ප්‍රයෝජනයට නොගෙන මුහුදට ගලා යාමට ඉඩ නොදිය යුතු බව මහා පරාක්‍රමබාහු රජු ප්‍රකාශ කළේය.",
+        "unesco.kicker": "ජාත්‍යන්තර සංස්කෘතික පිළිගැනීම · 1982",
+        "unesco.title": "යුනෙස්කෝ ලෝක උරුම පොළොන්නරුව",
+        "unesco.lead": "අද්විතීය ගෘහ නිර්මාණ හා වාරි තාක්ෂණ උරුමය උදෙසා 1982 දී යුනෙස්කෝ ලෝක උරුම ලැයිස්තුවට ඇතුළත් කරන ලදී.",
+        "map.kicker": "භූගෝලීය පිහිටීම සහ මාර්ගෝපදේශනය",
+        "map.title": "පොළොන්නරුව අන්තර්ක්‍රියාකාරී සිතියම",
+        "map.lead": "සිතියමේ හෝ ලැයිස්තුවේ ඇති ඕනෑම ස්මාරකයක් තෝරා එහි පිහිටීම සහ Google Maps මාර්ග උපදෙස් ලබාගන්න.",
+        "map.directory": "ප්‍රධාන ඓතිහාසික ස්ථාන",
+        "map.directions": "මාර්ග උපදෙස් (Google Maps)",
+        "guide.kicker": "සංචාරක සැලසුම් සහ ආචාරධර්ම",
+        "guide.title": "පොළොන්නරුව සංචාරක මඟපෙන්වීම",
+        "guide.lead": "පුරාවිද්‍යා කලාපය සුවපහසුව හා ගෞරවනීය ලෙස නැරඹීම සඳහා ප්‍රායෝගික උපදෙස් — වත්මන් ප්‍රවේශ ගාස්තු සඳහා නිල වෙබ් අඩවි පරීක්ෂා කරන්න.",
+        "guide.itineraryTitle": "යෝජිත එක්දින සංචාරක සැලැස්ම",
+        "guide.itineraryBody": "උදෑසන: පරාක්‍රම සමුද්‍ර වැව් බැම්ම සහ කෞතුකාගාරයෙන් ආරම්භ කර රජ මාලිගය, රාජ සභාව සහ දළදා මළුව (වටදාගෙය, හැටදාගෙය, නිශ්ශංක ලතා මණ්ඩපය, සත්මහල් ප්‍රාසාදය) නරඹන්න. දහවල් පෙර: පබළු වෙහෙර, ශිව දේවාල අංක 2 සහ රන්කොත් වෙහෙර වෙත යන්න. සවස් කාලය: ආලාහන පිරිවෙන (ලංකාතිලකය, කිරි වෙහෙර), සැඳෑ හිරු එළියෙන් දිදුලන ගල් විහාරය, නෙළුම් පොකුණ සහ තිවංක පිළිමගෙය නරඹන්න.",
+        "guide.official": "නිල උරුම ද්වාරය (මධ්‍යම සංස්කෘතික අරමුදල)",
+        "footer.subtitle": "ශ්‍රී ලංකාවේ පුරාණ රාජකීය අගනුවර",
+        "footer.blurb": "ශ්‍රී ලංකාවේ මධ්‍යකාලීන අගනුවර, පූජනීය ශෛලමය උරුමය සහ වාරි ශිෂ්ටාචාරයේ මතකය සුරැකීම.",
+        "footer.quick": "ඉක්මන් සබැඳි",
+        "footer.sites": "ප්‍රධාන ස්මාරක",
+        "mon.galvihara": "ගල් විහාරය",
+        "mon.vatadage": "පොළොන්නරුව වටදාගෙය",
+        "mon.palace": "රජ මාලිගය",
+        "mon.samudra": "පරාක්‍රම සමුද්‍රය",
+        "modal.location": "පිහිටීම",
+        "modal.significance": "ඓතිහාසික වැදගත්කම"
+      }
+    };
+
+    // State
+    let currentLang = "en";
+    try {
+      const saved = localStorage.getItem("polonnaruwa_lang");
+      if (saved === "en" || saved === "si") currentLang = saved;
+    } catch (e) {}
+
+    let activeHistoryId = HISTORY_TOPICS[0].id;
+    let activeMapId = "gal-vihara";
+    let cfIndex = 0;
+    let cfPlaying = true;
+    let cfDirection = 1; // 1 = right-to-left advancement, -1 = left-to-right
+    let cfTimer = null;
+    let lbIndex = 0;
+
+    function t(key) {
+      return (TRANSLATIONS[currentLang] && TRANSLATIONS[currentLang][key]) || TRANSLATIONS.en[key] || key;
+    }
+
+    function pick(obj) {
+      if (!obj) return "";
+      if (typeof obj === "string") return obj;
+      return obj[currentLang] || obj.en || "";
+    }
+
+    // -------------------------------------------------------------------------
+    // Floating Hero Particles
+    // -------------------------------------------------------------------------
+    function initParticles() {
+      const container = document.getElementById("hero-particles");
+      if (!container) return;
+      const frag = document.createDocumentFragment();
+      for (let i = 0; i < 18; i++) {
+        const dot = document.createElement("span");
+        dot.className = "particle";
+        dot.style.left = ((i * 37) % 96 + 2) + "%";
+        dot.style.top = ((i * 53) % 72 + 20) + "%";
+        dot.style.animationDuration = (6 + (i % 6) * 1.4) + "s";
+        dot.style.animationDelay = (i * 0.45) + "s";
+        frag.appendChild(dot);
+      }
+      container.appendChild(frag);
+    }
+
+    // -------------------------------------------------------------------------
+    // 3D Coverflow Photo Gallery Engine
+    // -------------------------------------------------------------------------
+    function wrapIdx(i) {
+      const len = GALLERY_DATA.length;
+      return ((i % len) + len) % len;
+    }
+
+    function shortestOffset(idx, activeIdx) {
+      const len = GALLERY_DATA.length;
+      let diff = idx - activeIdx;
+      if (diff > len / 2) diff -= len;
+      if (diff < -len / 2) diff += len;
+      return diff;
+    }
+
+    function buildCoverflowDOM() {
+      const stage = document.getElementById("coverflow-stage");
+      const strip = document.getElementById("cf-thumb-strip");
+      if (!stage || !strip) return;
+
+      const stageFrag = document.createDocumentFragment();
+      const stripFrag = document.createDocumentFragment();
+
+      GALLERY_DATA.forEach((item, idx) => {
+        const card = document.createElement("article");
+        card.className = "cf-card";
+        card.dataset.index = String(idx);
+        card.setAttribute("tabindex", "0");
+        card.setAttribute("role", "button");
+        card.setAttribute("aria-label", item.title.en);
+
+        const img = document.createElement("img");
+        img.src = item.src;
+        img.alt = item.title.en + " — Polonnaruwa, Sri Lanka";
+        img.loading = idx < 4 ? "eager" : "lazy";
+        img.referrerPolicy = "no-referrer";
+        img.addEventListener("error", () => window.handleImgError(img, item.title.en, item.title.si));
+
+        const refl = document.createElement("div");
+        refl.className = "cf-card-reflection";
+
+        const ov = document.createElement("div");
+        ov.className = "cf-card-overlay";
+        ov.innerHTML = `<div class="cf-card-num">${String(idx + 1).padStart(2, "0")} / ${GALLERY_DATA.length}</div>
+                        <h4 class="cf-card-title"></h4>
+                        <p class="cf-card-sub"></p>`;
+
+        card.appendChild(img);
+        card.appendChild(refl);
+        card.appendChild(ov);
+
+        card.addEventListener("click", () => {
+          pauseCoverflowOnInteract();
+          if (idx === cfIndex) {
+            openLightbox(idx);
+          } else {
+            goToSlide(idx);
+          }
+        });
+        card.addEventListener("keydown", (e) => {
+          if (e.key === "Enter" || e.key === " ") {
+            e.preventDefault();
+            pauseCoverflowOnInteract();
+            if (idx === cfIndex) openLightbox(idx);
+            else goToSlide(idx);
+          }
+        });
+        stageFrag.appendChild(card);
+
+        const thumb = document.createElement("button");
+        thumb.type = "button";
+        thumb.className = "cf-thumb";
+        thumb.dataset.index = String(idx);
+        thumb.setAttribute("aria-label", "View " + item.title.en);
+        const tImg = document.createElement("img");
+        tImg.src = item.src;
+        tImg.alt = item.title.en;
+        tImg.loading = "lazy";
+        tImg.referrerPolicy = "no-referrer";
+        tImg.addEventListener("error", () => window.handleImgError(tImg, item.title.en, item.title.si));
+        thumb.appendChild(tImg);
+        thumb.addEventListener("click", () => {
+          pauseCoverflowOnInteract();
+          goToSlide(idx);
+        });
+        stripFrag.appendChild(thumb);
+      });
+
+      stage.appendChild(stageFrag);
+      strip.appendChild(stripFrag);
+    }
+
+    function updateCoverflow() {
+      const stage = document.getElementById("coverflow-stage");
+      const strip = document.getElementById("cf-thumb-strip");
+      if (!stage || !strip) return;
+
+      const cards = stage.querySelectorAll(".cf-card");
+      cards.forEach((card, idx) => {
+        const item = GALLERY_DATA[idx];
+        const offset = shortestOffset(idx, cfIndex);
+        const abs = Math.abs(offset);
+        const visible = abs <= 3;
+        const sign = offset === 0 ? 0 : offset > 0 ? 1 : -1;
+        const tx = offset * 56;
+        const tz = -abs * 145;
+        const rotY = -sign * Math.min(abs * 25, 44);
+        const scale = offset === 0 ? 1 : Math.max(0.62, 1 - abs * 0.16);
+        const opacity = visible ? (offset === 0 ? 1 : Math.max(0.32, 1 - abs * 0.25)) : 0;
+
+        card.classList.toggle("is-active", offset === 0);
+        card.style.zIndex = String(30 - abs);
+        card.style.opacity = String(opacity);
+        card.style.pointerEvents = visible ? "auto" : "none";
+        card.style.filter = offset === 0 ? "brightness(1)" : "brightness(0.72)";
+        card.style.transform = `translate3d(calc(-50% + ${tx}%), -50%, ${tz}px) rotateY(${rotY}deg) scale(${scale})`;
+
+        const tEl = card.querySelector(".cf-card-title");
+        const sEl = card.querySelector(".cf-card-sub");
+        if (tEl) tEl.textContent = pick(item.title);
+        if (sEl) sEl.textContent = currentLang === "en" ? item.title.si : item.title.en;
+      });
+
+      const activeItem = GALLERY_DATA[cfIndex];
+      document.getElementById("cf-counter").textContent =
+        String(cfIndex + 1).padStart(2, "0") + " / " + String(GALLERY_DATA.length).padStart(2, "0");
+      document.getElementById("cf-active-title").textContent = activeItem.title.en;
+      document.getElementById("cf-active-si").textContent = activeItem.title.si;
+      document.getElementById("cf-active-desc").textContent = pick(activeItem.desc);
+      document.getElementById("cf-active-credit").textContent = activeItem.credit;
+      document.getElementById("cf-progress-fill").style.width =
+        (((cfIndex + 1) / GALLERY_DATA.length) * 100).toFixed(1) + "%";
+
+      const thumbs = strip.querySelectorAll(".cf-thumb");
+      thumbs.forEach((th, idx) => th.classList.toggle("active", idx === cfIndex));
+      const activeThumb = thumbs[cfIndex];
+      if (activeThumb) {
+        const targetLeft = activeThumb.offsetLeft - strip.clientWidth / 2 + activeThumb.offsetWidth / 2;
+        strip.scrollLeft = Math.max(0, targetLeft);
+      }
+    }
+
+    function goToSlide(idx) {
+      cfIndex = wrapIdx(idx);
+      updateCoverflow();
+    }
+
+    function stepSlide(delta) {
+      cfIndex = wrapIdx(cfIndex + delta);
+      updateCoverflow();
+    }
+
+    function startCoverflowTimer() {
+      stopCoverflowTimer();
+      if (!cfPlaying) return;
+      cfTimer = window.setInterval(() => {
+        stepSlide(cfDirection);
+      }, 4000);
+    }
+
+    function stopCoverflowTimer() {
+      if (cfTimer !== null) {
+        clearInterval(cfTimer);
+        cfTimer = null;
+      }
+    }
+
+    function syncPlayUI() {
+      const icon = document.getElementById("cf-play-icon");
+      const label = document.getElementById("cf-play-label");
+      const btn = document.getElementById("cf-play-btn");
+      if (icon) icon.innerHTML = cfPlaying ? "&#10074;&#10074;" : "&#9654;";
+      if (label) label.textContent = cfPlaying ? t("gallery.pause") : t("gallery.play");
+      if (btn) btn.setAttribute("aria-label", cfPlaying ? t("gallery.pause") : t("gallery.play"));
+
+      const dirBtn = document.getElementById("cf-dir-btn");
+      if (dirBtn) dirBtn.textContent = cfDirection === 1 ? t("gallery.dirR2L") : t("gallery.dirL2R");
+    }
+
+    function pauseCoverflowOnInteract() {
+      if (cfPlaying) {
+        cfPlaying = false;
+        stopCoverflowTimer();
+        syncPlayUI();
+      }
+    }
+
+    function initCoverflowEvents() {
+      document.getElementById("cf-prev-btn")?.addEventListener("click", () => {
+        pauseCoverflowOnInteract();
+        stepSlide(-1);
+      });
+      document.getElementById("cf-next-btn")?.addEventListener("click", () => {
+        pauseCoverflowOnInteract();
+        stepSlide(1);
+      });
+      document.getElementById("cf-play-btn")?.addEventListener("click", () => {
+        cfPlaying = !cfPlaying;
+        if (cfPlaying) startCoverflowTimer();
+        else stopCoverflowTimer();
+        syncPlayUI();
+      });
+      document.getElementById("cf-dir-btn")?.addEventListener("click", () => {
+        cfDirection = cfDirection === 1 ? -1 : 1;
+        syncPlayUI();
+        stepSlide(cfDirection);
+      });
+      document.getElementById("cf-fullscreen-btn")?.addEventListener("click", () => {
+        pauseCoverflowOnInteract();
+        openLightbox(cfIndex);
+      });
+
+      // Touch & Pointer Drag / Swipe on Coverflow Stage
+      const stage = document.getElementById("coverflow-stage");
+      if (stage) {
+        let startX = null;
+        stage.addEventListener("pointerdown", (e) => {
+          startX = e.clientX;
+        });
+        stage.addEventListener("pointerup", (e) => {
+          if (startX === null) return;
+          const dx = e.clientX - startX;
+          startX = null;
+          if (Math.abs(dx) > 42) {
+            pauseCoverflowOnInteract();
+            stepSlide(dx < 0 ? 1 : -1);
+          }
+        });
+        stage.addEventListener("touchstart", (e) => {
+          if (e.touches && e.touches[0]) startX = e.touches[0].clientX;
+        }, { passive: true });
+        stage.addEventListener("touchend", (e) => {
+          if (startX === null || !e.changedTouches || !e.changedTouches[0]) return;
+          const dx = e.changedTouches[0].clientX - startX;
+          startX = null;
+          if (Math.abs(dx) > 40) {
+            pauseCoverflowOnInteract();
+            stepSlide(dx < 0 ? 1 : -1);
+          }
+        }, { passive: true });
+      }
+    }
+
+    // -------------------------------------------------------------------------
+    // Fullscreen Lightbox
+    // -------------------------------------------------------------------------
+    function renderLightbox() {
+      const item = GALLERY_DATA[lbIndex];
+      const img = document.getElementById("lb-img");
+      img.dataset.fallbackApplied = "0";
+      img.src = item.src;
+      img.alt = item.title.en;
+      img.onerror = () => window.handleImgError(img, item.title.en, item.title.si);
+      document.getElementById("lb-counter").textContent =
+        String(lbIndex + 1).padStart(2, "0") + " / " + String(GALLERY_DATA.length).padStart(2, "0");
+      document.getElementById("lb-title").textContent = item.title.en;
+      document.getElementById("lb-si").textContent = item.title.si;
+      document.getElementById("lb-desc").textContent = pick(item.desc);
+      document.getElementById("lb-credit").textContent = item.credit;
+    }
+
+    function openLightbox(idx) {
+      lbIndex = wrapIdx(idx);
+      renderLightbox();
+      const box = document.getElementById("gallery-lightbox");
+      box.classList.add("open");
+      document.getElementById("lb-close")?.focus();
+    }
+
+    function closeLightbox() {
+      document.getElementById("gallery-lightbox")?.classList.remove("open");
+    }
+
+    // -------------------------------------------------------------------------
+    // Attractions & Detail Modal
+    // -------------------------------------------------------------------------
+    function renderAttractions() {
+      const grid = document.getElementById("attractions-grid");
+      if (!grid) return;
+      grid.innerHTML = "";
+      const frag = document.createDocumentFragment();
+
+      ATTRACTIONS_DATA.forEach((site) => {
+        const gItem = GALLERY_DATA[site.galleryIndex];
+        const card = document.createElement("article");
+        card.className = "site-card liquid-glass glass-sheen";
+        const mapsUrl = `https://www.google.com/maps/search/?api=1&query=${site.lat},${site.lng}`;
+
+        card.innerHTML = `
+          <div class="site-media">
+            <img src="${gItem.src}" alt="${site.title.en}" loading="lazy" referrerpolicy="no-referrer" />
+            <div class="site-media-scrim"></div>
+          </div>
+          <div class="site-body">
+            <div class="site-meta">${pick(site.location)}</div>
+            <h3 class="site-title">${site.title.en}</h3>
+            <p class="site-si">${site.title.si}</p>
+            <p class="site-desc">${pick(site.shortDesc)}</p>
+            <div style="font-size:0.8rem; color:var(--ivory-subtle);">${pick(site.significance)}</div>
+            <div class="site-actions">
+              <button type="button" class="site-btn site-btn-gold" data-explore="${site.id}">${t("sites.explore")}</button>
+              <button type="button" class="site-btn" data-viewphoto="${site.galleryIndex}">${t("sites.photos")}</button>
+              <a href="${mapsUrl}" target="_blank" rel="noopener noreferrer" class="site-btn">${t("sites.maps")}</a>
+            </div>
+          </div>
+        `;
+        const img = card.querySelector("img");
+        img.addEventListener("error", () => window.handleImgError(img, site.title.en, site.title.si));
+        card.querySelector("[data-explore]").addEventListener("click", () => openSiteModal(site.id));
+        card.querySelector("[data-viewphoto]").addEventListener("click", () => {
+          pauseCoverflowOnInteract();
+          goToSlide(site.galleryIndex);
+          openLightbox(site.galleryIndex);
+        });
+        frag.appendChild(card);
+      });
+      grid.appendChild(frag);
+    }
+
+    function openSiteModal(siteId) {
+      const site = ATTRACTIONS_DATA.find((s) => s.id === siteId) || ATTRACTIONS_DATA[0];
+      const gItem = GALLERY_DATA[site.galleryIndex];
+      const mapsUrl = `https://www.google.com/maps/dir/?api=1&destination=${site.lat},${site.lng}`;
+      const body = document.getElementById("site-modal-body");
+      body.innerHTML = `
+        <div style="border-radius:20px; overflow:hidden; aspect-ratio:16/9; margin-bottom:20px; background:#10201C;">
+          <img id="modal-hero-img" src="${gItem.src}" alt="${site.title.en}" style="width:100%; height:100%; object-fit:cover;" referrerpolicy="no-referrer" />
+        </div>
+        <div style="font-size:0.82rem; color:var(--gold); font-weight:600; margin-bottom:4px;">${t("modal.location")}: ${pick(site.location)}</div>
+        <h2 id="modal-site-title" style="font-family:var(--font-display); font-size:2.1rem; margin:0 0 4px;">${site.title.en}</h2>
+        <p style="margin:0 0 14px; color:var(--gold); font-size:1.1rem; font-weight:600;">${site.title.si}</p>
+        <p style="margin:0 0 14px; color:var(--ivory); font-size:0.95rem;"><strong>${t("modal.significance")}:</strong> ${pick(site.significance)}</p>
+        <p style="margin:0 0 22px; color:var(--ivory-muted); line-height:1.75;">${pick(site.fullDesc)}</p>
+        <div style="display:flex; flex-wrap:wrap; gap:10px;">
+          <button type="button" class="glass-btn" id="modal-open-lb">${t("sites.photos")}</button>
+          <a href="${mapsUrl}" target="_blank" rel="noopener noreferrer" class="glass-btn glass-btn-primary">${t("sites.maps")}</a>
+        </div>
+      `;
+      const mImg = document.getElementById("modal-hero-img");
+      mImg.addEventListener("error", () => window.handleImgError(mImg, site.title.en, site.title.si));
+      document.getElementById("modal-open-lb").addEventListener("click", () => {
+        closeSiteModal();
+        openLightbox(site.galleryIndex);
+      });
+      document.getElementById("site-modal").classList.add("open");
+      document.getElementById("site-modal-close").focus();
+    }
+
+    function closeSiteModal() {
+      document.getElementById("site-modal")?.classList.remove("open");
+    }
+
+    // -------------------------------------------------------------------------
+    // History, Timeline, Kings, Samudra, UNESCO, Map, Guide Renderers
+    // -------------------------------------------------------------------------
+    function renderHistory() {
+      const tabsEl = document.getElementById("history-tabs");
+      const artEl = document.getElementById("history-article");
+      if (!tabsEl || !artEl) return;
+
+      tabsEl.innerHTML = "";
+      HISTORY_TOPICS.forEach((topic) => {
+        const btn = document.createElement("button");
+        btn.type = "button";
+        btn.className = "history-tab" + (topic.id === activeHistoryId ? " active" : "");
+        btn.setAttribute("role", "tab");
+        btn.setAttribute("aria-selected", String(topic.id === activeHistoryId));
+        btn.textContent = pick(topic.title);
+        btn.addEventListener("click", () => {
+          activeHistoryId = topic.id;
+          renderHistory();
+        });
+        tabsEl.appendChild(btn);
+      });
+
+      const current = HISTORY_TOPICS.find((x) => x.id === activeHistoryId) || HISTORY_TOPICS[0];
+      const paragraphs = current.body[currentLang] || current.body.en;
+      artEl.innerHTML = `
+        <div style="font-size:0.8rem; letter-spacing:0.16em; text-transform:uppercase; color:var(--gold); margin-bottom:8px;">${t("history.kicker")}</div>
+        <h3 style="font-family:var(--font-display); font-size:clamp(1.7rem,3vw,2.35rem); margin:0 0 6px;">${current.title.en}</h3>
+        <p style="margin:0 0 22px; color:var(--gold); font-weight:600; font-size:1.05rem;">${current.title.si}</p>
+        <div class="history-prose">
+          ${paragraphs.map((p) => `<p>${p}</p>`).join("")}
+        </div>
+      `;
+    }
+
+    function renderTimeline() {
+      const root = document.getElementById("timeline-items");
+      if (!root) return;
+      root.innerHTML = "";
+      TIMELINE_DATA.forEach((item, i) => {
+        const row = document.createElement("article");
+        row.className = "tl-item " + (i % 2 === 0 ? "is-left" : "is-right");
+        row.innerHTML = `
+          <div class="tl-node" aria-hidden="true"></div>
+          <div class="tl-card liquid-glass glass-sheen">
+            <div class="tl-media">
+              <img src="${item.img}" alt="${item.title.en}" loading="lazy" referrerpolicy="no-referrer" />
+            </div>
+            <div class="tl-year">${item.year}</div>
+            <h3 style="font-family:var(--font-display); font-size:1.45rem; margin:4px 0 4px;">${pick(item.title)}</h3>
+            <p style="margin:0; font-size:0.92rem; color:var(--ivory-muted);">${pick(item.summary)}</p>
+            <div class="tl-expand" id="tl-exp-${i}">${pick(item.details)}</div>
+            <button type="button" class="site-btn" style="margin-top:12px;" data-tl-toggle="${i}" aria-expanded="false">${t("timeline.more")}</button>
+          </div>
+        `;
+        const img = row.querySelector("img");
+        img.addEventListener("error", () => window.handleImgError(img, item.title.en, item.title.si));
+        const btn = row.querySelector("[data-tl-toggle]");
+        const exp = row.querySelector(`#tl-exp-${i}`);
+        btn.addEventListener("click", () => {
+          const isOpen = exp.classList.toggle("open");
+          btn.setAttribute("aria-expanded", String(isOpen));
+          btn.textContent = isOpen ? t("timeline.less") : t("timeline.more");
+        });
+        root.appendChild(row);
+      });
+    }
+
+    function renderKings() {
+      const grid = document.getElementById("kings-grid");
+      if (!grid) return;
+      grid.innerHTML = "";
+      KINGS_DATA.forEach((k) => {
+        const card = document.createElement("article");
+        card.className = "king-card liquid-glass-gold glass-sheen";
+        card.innerHTML = `
+          <div class="king-visual">
+            <img src="${k.img}" alt="${k.name.en}" loading="lazy" referrerpolicy="no-referrer" />
+            <div class="king-note">${pick(k.imgLabel)}</div>
+          </div>
+          <div class="king-body">
+            <div style="font-size:0.78rem; color:var(--gold); font-weight:600; font-variant-numeric:tabular-nums;">${t("kings.reign")}: ${k.reign}</div>
+            <h3 style="font-family:var(--font-display); font-size:1.55rem; margin:0;">${k.name.en}</h3>
+            <p style="margin:0; color:#DFC77B; font-weight:600; font-size:0.95rem;">${k.name.si}</p>
+            <p style="margin:4px 0 0; font-size:0.9rem; color:var(--ivory); font-weight:600;">${pick(k.importance)}</p>
+            <p style="margin:0; font-size:0.88rem; color:var(--ivory-muted);"><strong>${t("kings.achievements")}:</strong> ${pick(k.achievements)}</p>
+            <p style="margin:auto 0 0; padding-top:10px; border-top:1px solid rgba(248,245,236,0.12); font-size:0.82rem; color:var(--ivory-subtle);"><strong>${t("kings.monuments")}:</strong> ${pick(k.monuments)}</p>
+          </div>
+        `;
+        const img = card.querySelector("img");
+        img.addEventListener("error", () => window.handleImgError(img, k.name.en, k.name.si));
+        grid.appendChild(card);
+      });
+    }
+
+    function renderPanels(containerId, items) {
+      const el = document.getElementById(containerId);
+      if (!el) return;
+      el.innerHTML = items.map((item) => `
+        <article class="mini-glass-panel liquid-glass glass-sheen">
+          <h3>${pick(item.title)}</h3>
+          <p>${pick(item.body)}</p>
+        </article>
+      `).join("");
+    }
+
+    function renderMap() {
+      const pinsGroup = document.getElementById("svg-map-pins");
+      const listEl = document.getElementById("map-list");
+      if (!pinsGroup || !listEl) return;
+
+      const bounds = { minLat: 7.926, maxLat: 7.982, minLng: 80.980, maxLng: 81.014 };
+      pinsGroup.innerHTML = "";
+      listEl.innerHTML = "";
+
+      MAP_LOCATIONS.forEach((loc, i) => {
+        const xRatio = (loc.lng - bounds.minLng) / (bounds.maxLng - bounds.minLng);
+        const yRatio = (bounds.maxLat - loc.lat) / (bounds.maxLat - bounds.minLat);
+        const x = 140 + xRatio * 680;
+        const y = 60 + yRatio * 420;
+        const isActive = loc.id === activeMapId;
+
+        const g = document.createElementNS("http://www.w3.org/2000/svg", "g");
+        g.setAttribute("class", "map-pin");
+        g.setAttribute("tabindex", "0");
+        g.setAttribute("role", "button");
+        g.setAttribute("aria-label", loc.title.en);
+
+        const outer = document.createElementNS("http://www.w3.org/2000/svg", "circle");
+        outer.setAttribute("cx", x.toFixed(1));
+        outer.setAttribute("cy", y.toFixed(1));
+        outer.setAttribute("r", isActive ? "16" : "11");
+        outer.setAttribute("fill", isActive ? "rgba(212,175,55,0.34)" : "rgba(212,175,55,0.14)");
+        outer.setAttribute("stroke", "#D4AF37");
+        outer.setAttribute("stroke-width", isActive ? "2" : "1");
+
+        const core = document.createElementNS("http://www.w3.org/2000/svg", "circle");
+        core.setAttribute("class", "pin-core");
+        core.setAttribute("cx", x.toFixed(1));
+        core.setAttribute("cy", y.toFixed(1));
+        core.setAttribute("r", isActive ? "6.5" : "4.5");
+        core.setAttribute("fill", isActive ? "#FFF4CC" : "#D4AF37");
+
+        const placeLeft = loc.id === "lankatilaka" || loc.id === "vatadage" || loc.id === "museum";
+        const label = document.createElementNS("http://www.w3.org/2000/svg", "text");
+        label.setAttribute("x", (placeLeft ? x - 16 : x + 16).toFixed(1));
+        label.setAttribute("y", (y + 4).toFixed(1));
+        label.setAttribute("text-anchor", placeLeft ? "end" : "start");
+        label.setAttribute("fill", isActive ? "#F8F5EC" : "rgba(248,245,236,0.85)");
+        label.setAttribute("font-size", isActive ? "13.5" : "11.5");
+        label.setAttribute("font-weight", isActive ? "700" : "500");
+        label.setAttribute("font-family", "Plus Jakarta Sans, Noto Sans Sinhala, sans-serif");
+        label.textContent = pick(loc.title);
+
+        g.appendChild(outer);
+        g.appendChild(core);
+        g.appendChild(label);
+        g.addEventListener("click", () => { activeMapId = loc.id; renderMap(); });
+        g.addEventListener("keydown", (e) => {
+          if (e.key === "Enter" || e.key === " ") { e.preventDefault(); activeMapId = loc.id; renderMap(); }
+        });
+        pinsGroup.appendChild(g);
+
+        const btn = document.createElement("button");
+        btn.type = "button";
+        btn.className = "map-loc-btn" + (isActive ? " active" : "");
+        btn.innerHTML = `
+          <div>
+            <div style="font-weight:600; color:var(--ivory); font-size:0.95rem;">${String(i + 1).padStart(2, "0")}. ${loc.title.en}</div>
+            <div style="font-size:0.82rem; color:var(--gold);">${loc.title.si}</div>
+          </div>
+          <span style="font-size:0.75rem; color:var(--ivory-subtle); font-variant-numeric:tabular-nums;">${loc.lat.toFixed(4)}°N</span>
+        `;
+        btn.addEventListener("click", () => { activeMapId = loc.id; renderMap(); });
+        listEl.appendChild(btn);
+      });
+
+      const active = MAP_LOCATIONS.find((l) => l.id === activeMapId) || MAP_LOCATIONS[0];
+      document.getElementById("map-selected-coords").textContent = `${active.lat.toFixed(4)}° N, ${active.lng.toFixed(4)}° E`;
+      document.getElementById("map-selected-title").textContent = active.title.en;
+      document.getElementById("map-selected-si").textContent = active.title.si;
+      document.getElementById("map-selected-gmaps").href =
+        `https://www.google.com/maps/dir/?api=1&destination=${active.lat},${active.lng}`;
+    }
+
+    function renderGuide() {
+      const grid = document.getElementById("guide-grid");
+      if (!grid) return;
+      let html = GUIDE_ITEMS.map((g) => `
+        <article class="guide-card liquid-glass glass-sheen">
+          <h3>${pick(g.title)}</h3>
+          <p>${pick(g.body)}</p>
+        </article>
+      `).join("");
+
+      html += `
+        <article class="guide-card liquid-glass-gold glass-sheen" style="grid-column: 1 / -1; display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:18px;">
+          <div style="flex:1; min-width:min(260px, 100%);">
+            <h3>${t("guide.itineraryTitle")}</h3>
+            <p style="margin:0;">${t("guide.itineraryBody")}</p>
+          </div>
+          <a href="https://ccf.gov.lk/" target="_blank" rel="noopener noreferrer" class="glass-btn glass-btn-primary">${t("guide.official")}</a>
+        </article>
+      `;
+      grid.innerHTML = html;
+    }
+
+    // -------------------------------------------------------------------------
+    // Language Switcher & Full Website Translation
+    // -------------------------------------------------------------------------
+    function applyLanguage(lang) {
+      currentLang = lang === "si" ? "si" : "en";
+      document.documentElement.setAttribute("lang", currentLang);
+      try { localStorage.setItem("polonnaruwa_lang", currentLang); } catch (e) {}
+
+      document.querySelectorAll(".lang-btn").forEach((btn) => {
+        const isCurrent = btn.dataset.lang === currentLang;
+        btn.classList.toggle("active", isCurrent);
+        btn.setAttribute("aria-pressed", String(isCurrent));
+      });
+
+      document.querySelectorAll("[data-i18n]").forEach((el) => {
+        const key = el.getAttribute("data-i18n");
+        el.textContent = t(key);
+      });
+
+      syncPlayUI();
+      updateCoverflow();
+      renderAttractions();
+      renderHistory();
+      renderTimeline();
+      renderKings();
+      renderPanels("samudra-panels", SAMUDRA_PANELS);
+      renderPanels("unesco-panels", UNESCO_PANELS);
+      renderMap();
+      renderGuide();
+    }
+
+    // -------------------------------------------------------------------------
+    // Navigation, Scroll Spy, Timeline Progress, Reveal & Global Keys
+    // -------------------------------------------------------------------------
+    function initScrollBehavior() {
+      const nav = document.getElementById("main-nav");
+      const btt = document.getElementById("back-to-top");
+      const tlRoot = document.getElementById("timeline-root");
+      const tlProg = document.getElementById("timeline-progress");
+      const sections = ["home", "gallery", "sites", "history", "kings", "engineering", "unesco", "map", "guide"]
+        .map((id) => document.getElementById(id))
+        .filter(Boolean);
+
+      function onScroll() {
+        const y = window.scrollY;
+        nav?.classList.toggle("scrolled", y > 48);
+        btt?.classList.toggle("visible", y > 460);
+
+        if (tlRoot && tlProg) {
+          const rect = tlRoot.getBoundingClientRect();
+          const vh = window.innerHeight;
+          const pct = Math.max(0, Math.min(100, ((vh * 0.65 - rect.top) / (rect.height || 1)) * 100));
+          tlProg.style.height = pct.toFixed(1) + "%";
+        }
+
+        let currentSection = "home";
+        for (const sec of sections) {
+          if (sec.getBoundingClientRect().top <= 160) currentSection = sec.id;
+        }
+        document.querySelectorAll("[data-section]").forEach((link) => {
+          link.classList.toggle("active", link.dataset.section === currentSection);
+        });
+      }
+
+      window.addEventListener("scroll", onScroll, { passive: true });
+      onScroll();
+
+      btt?.addEventListener("click", () => {
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      });
+
+      // Scroll reveal observer
+      if ("IntersectionObserver" in window) {
+        document.documentElement.classList.add("reveal-ready");
+        const io = new IntersectionObserver((entries) => {
+          entries.forEach((en) => {
+            if (en.isIntersecting) {
+              en.target.classList.add("is-visible");
+              io.unobserve(en.target);
+            }
+          });
+        }, { threshold: 0.12 });
+        document.querySelectorAll(".reveal").forEach((el) => io.observe(el));
+      }
+    }
+
+    function initGlobalUI() {
+      // Language buttons
+      document.querySelectorAll(".lang-btn").forEach((btn) => {
+        btn.addEventListener("click", () => applyLanguage(btn.dataset.lang));
+      });
+
+      // Mobile drawer
+      const toggle = document.getElementById("nav-toggle");
+      const drawer = document.getElementById("mobile-drawer");
+      toggle?.addEventListener("click", () => {
+        const open = drawer.classList.toggle("open");
+        toggle.setAttribute("aria-expanded", String(open));
+      });
+      drawer?.querySelectorAll("a").forEach((a) => {
+        a.addEventListener("click", () => {
+          drawer.classList.remove("open");
+          toggle?.setAttribute("aria-expanded", "false");
+        });
+      });
+
+      // Footer quick monument modals
+      document.querySelectorAll("[data-open-site]").forEach((a) => {
+        a.addEventListener("click", () => {
+          openSiteModal(a.getAttribute("data-open-site"));
+        });
+      });
+
+      // Modal & Lightbox controls
+      document.getElementById("site-modal-close")?.addEventListener("click", closeSiteModal);
+      document.getElementById("site-modal")?.addEventListener("click", (e) => {
+        if (e.target === e.currentTarget) closeSiteModal();
+      });
+
+      document.getElementById("lb-close")?.addEventListener("click", closeLightbox);
+      document.getElementById("lb-prev")?.addEventListener("click", () => {
+        lbIndex = wrapIdx(lbIndex - 1);
+        renderLightbox();
+      });
+      document.getElementById("lb-next")?.addEventListener("click", () => {
+        lbIndex = wrapIdx(lbIndex + 1);
+        renderLightbox();
+      });
+      document.getElementById("gallery-lightbox")?.addEventListener("click", (e) => {
+        if (e.target === e.currentTarget) closeLightbox();
+      });
+
+      // Keyboard navigation
+      document.addEventListener("keydown", (e) => {
+        const lbOpen = document.getElementById("gallery-lightbox")?.classList.contains("open");
+        const modalOpen = document.getElementById("site-modal")?.classList.contains("open");
+        if (e.key === "Escape") {
+          if (lbOpen) closeLightbox();
+          if (modalOpen) closeSiteModal();
+          drawer?.classList.remove("open");
+        } else if (lbOpen && e.key === "ArrowRight") {
+          lbIndex = wrapIdx(lbIndex + 1);
+          renderLightbox();
+        } else if (lbOpen && e.key === "ArrowLeft") {
+          lbIndex = wrapIdx(lbIndex - 1);
+          renderLightbox();
+        } else if (!lbOpen && !modalOpen) {
+          const tag = document.activeElement && document.activeElement.tagName;
+          if (tag !== "INPUT" && tag !== "TEXTAREA") {
+            if (e.key === "ArrowRight") { pauseCoverflowOnInteract(); stepSlide(1); }
+            if (e.key === "ArrowLeft") { pauseCoverflowOnInteract(); stepSlide(-1); }
+          }
+        }
+      });
+    }
+
+    // Boot
+    function boot() {
+      initParticles();
+      buildCoverflowDOM();
+      initCoverflowEvents();
+      initGlobalUI();
+      applyLanguage(currentLang);
+      initScrollBehavior();
+      startCoverflowTimer();
+
+      const loader = document.getElementById("page-loader");
+      if (loader) {
+        window.setTimeout(() => loader.classList.add("loaded"), 350);
+      }
+    }
+
+    if (document.readyState === "loading") {
+      document.addEventListener("DOMContentLoaded", boot);
+    } else {
+      boot();
+    }
+  })();
+  </script>
+</body>
+</html>
